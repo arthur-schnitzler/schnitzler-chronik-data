@@ -58,19 +58,9 @@
   [
  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
  "Rodaun",
  "ref":
  "pmb173"}
- ,  {
- "placeName":
- "Hofmannsthal-Schlössl",
- "ref":
- "pmb40297"}
  ,  {
  "placeName":
  "Riviera",
@@ -86,6 +76,16 @@
  "Palais Thun-Salm",
  "ref":
  "pmb40389"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
+ ,  {
+ "placeName":
+ "Hofmannsthal-Schlössl",
+ "ref":
+ "pmb40297"}
  ]
 }
 }, {
@@ -98,5 +98,36 @@
  "idno":
  "https://wienerschnitzler.org/tag.html#1902-03-28",
  "head":
- "Hinterbrühl"
+ "Hinterbrühl",
+ "desc":
+{"listPlace":
+  [
+ {
+ "placeName":
+ "Hauptstraße 56 [Hinterbrühl]",
+ "ref":
+ ""}
+ ]
+}
+}, {
+ "type":
+ "wienerschnitzler",
+ "color":
+ "#6F5106",
+ "caption":
+ "Wiener Schnitzler",
+ "idno":
+ "https://wienerschnitzler.org/tag.html#1902-03-28",
+ "head":
+ "Wien",
+ "desc":
+{"listPlace":
+  [
+ {
+ "placeName":
+ "IX., Alsergrund",
+ "ref":
+ ""}
+ ]
+}
 }] 

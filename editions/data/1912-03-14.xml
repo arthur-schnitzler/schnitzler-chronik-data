@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -120,9 +120,6 @@
                      <place corresp="#51">
                         <placeName>I., Innere Stadt</placeName>
                         <listPlace>
-                           <place corresp="#pmb15">
-                              <placeName>Oper</placeName>
-                           </place>
                            <place corresp="#pmb43">
                               <placeName>Café Imperial</placeName>
                            </place>
@@ -138,6 +135,11 @@
                      </place>
                   </listPlace>
                </desc>
+               <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1912-03-14</idno>
+            </event>
+            <event when-iso="1912-03-14">
+               <head corresp="#pmb405742">Großer Musikvereinssaal</head>
+               <desc/>
                <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1912-03-14</idno>
             </event>
             <event when-iso="1912-03-14">
@@ -183,16 +185,19 @@
                <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb252928.html</idno>
             </event>
             <event when-iso="1912-03-14">
-               <head>Aufführung von 8. Sinfonie, 14.3.1912</head>
+               <head>Premiere von 8. Sinfonie, 14.3.1912</head>
                <desc>
                   <listOrg>
                      <org role="veranstaltet von">
-                        <orgName key="pmb36689">K.K. Hof-Oper</orgName>
+                        <orgName key="pmb281427">Wiener Konzertvereinsorchester</orgName>
+                     </org>
+                     <org role="veranstaltet von">
+                        <orgName key="pmb201025">Wiener Singakademie</orgName>
                      </org>
                   </listOrg>
                   <listBibl>
                      <bibl>
-                        <title key="pmb148402">8. Sinfonie in Es-Dur</title>
+                        <title key="pmb148402">Sinfonie Nr. 8 Es-Dur</title>
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                   </listBibl>
@@ -203,12 +208,36 @@
                      <person role="hat mitwirkend">
                         <persName key="pmb13041">Walter, Bruno</persName>
                      </person>
+                     <person role="hat teilnehmend">
+                        <persName key="pmb2173">Schnitzler, Olga</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb16370">Foerstel, Gertrude</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb305599">Winternitz-Dorda, Martha</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb14801">Madame Charles Cahier</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb305165">Kittel, Hermine</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb8784">Maikl, Georg</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb25405">Steiner, Franz</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb8879">Mayr, Richard</persName>
+                     </person>
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
+                        <placeName role="veranstaltet in" key="pmb405742">Großer Musikvereinssaal</placeName>
                         <location>
-                           <geo>48,203 16,3691</geo>
+                           <geo>48,20048888888889 16,37273888888889</geo>
                         </location>
                      </place>
                   </listPlace>

@@ -86,11 +86,6 @@
  "pmb118"}
  ,  {
  "placeName":
- "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
- "ref":
- "pmb167782"}
- ,  {
- "placeName":
  "Wollzeile 15 (»Berthahof«)",
  "ref":
  "pmb190427"}
@@ -109,6 +104,11 @@
  "Wien",
  "ref":
  "pmb50"}
+ ,  {
+ "placeName":
+ "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
+ "ref":
+ "pmb167782"}
  ]
 }
 }, {
@@ -204,16 +204,6 @@
  "pmb1283"}
  ,  {
  "placeName":
- "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
- "ref":
- "pmb167782"}
- ,  {
- "placeName":
- "Salesianergasse 12",
- "ref":
- "pmb192623"}
- ,  {
- "placeName":
  "Nürnberg",
  "ref":
  "pmb44172"}
@@ -227,6 +217,16 @@
  "Oper",
  "ref":
  "pmb15"}
+ ,  {
+ "placeName":
+ "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
+ "ref":
+ "pmb167782"}
+ ,  {
+ "placeName":
+ "Salesianergasse 12",
+ "ref":
+ "pmb192623"}
  ],
  "listOrg":
   [
@@ -300,19 +300,19 @@
   [
  {
  "placeName":
+ "Siebenbrunnengasse 29",
+ "ref":
+ "pmb630600"}
+ ,  {
+ "placeName":
+ "Salesianergasse 12",
+ "ref":
+ "pmb192623"}
+ ,  {
+ "placeName":
  "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
  "ref":
  "pmb167782"}
- ,  {
- "placeName":
- "Wien",
- "ref":
- "pmb50"}
- ,  {
- "placeName":
- "Siebenbrunnengasse",
- "ref":
- "pmb566"}
  ],
  "listOrg":
   [
@@ -345,6 +345,44 @@
  ,  {
  "placeName":
  "I., Innere Stadt",
+ "ref":
+ ""}
+ ]
+}
+}, {
+ "type":
+ "URL",
+ "subtype":
+ "schnitzler-kultur",
+ "filename":
+ "pmb364861",
+ "idno":
+ "https://schnitzler-kultur.acdh.oeaw.ac.at/pmb364861.html",
+ "head":
+ "Opernredoute, 1.2.1893",
+ "desc":
+{"listPerson":
+  [
+{
+ "persName":
+ "Richard Beer-Hofmann",
+ "ref":
+ ""},
+ {
+ "persName":
+ "Arthur Schnitzler",
+ "ref":
+ ""},
+ {
+ "persName":
+ "Felix Salten",
+ "ref":
+ ""}],
+ "listPlace":
+  [
+ {
+ "placeName":
+ "Oper",
  "ref":
  ""}
  ]

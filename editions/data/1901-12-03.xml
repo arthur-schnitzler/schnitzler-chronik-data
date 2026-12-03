@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -94,22 +94,16 @@
                      <person>
                         <persName ref="pmb353122">Clara Westhoff</persName>
                      </person>
-                     <person>
-                        <persName ref="pmb10928">Otto Julius Bierbaum</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb2914">Oskar Bie</persName>
-                     </person>
                   </listPerson>
                   <listBibl>
                      <bibl>
-                        <title ref="pmb29957">Lebendige Stunden</title>
+                        <title ref="pmb29845">Die Gefährtin. Schauspiel in einem Akt</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb29957">Lebendige Stunden. Schauspiel in einem Aufzug</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb36152">Neue Deutsche Rundschau</title>
-                     </bibl>
-                     <bibl>
-                        <title ref="pmb29845">Die Gefährtin. Schauspiel in einem Akt</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb79052">Das tägliche Leben. Drama in zwei Akten</title>
@@ -123,19 +117,19 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                        <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb258929">Westerwede</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168">Berlin</placeName>
+                        <placeName ref="pmb506">Hamburg</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb506">Hamburg</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -143,10 +137,10 @@
                         <orgName ref="pmb29654">Albert Langen</orgName>
                      </org>
                      <org>
-                        <orgName ref="pmb61685">Residenz-Theater Berlin</orgName>
+                        <orgName ref="pmb45530">Deutsches Schauspielhaus in Hamburg</orgName>
                      </org>
                      <org>
-                        <orgName ref="pmb45530">Deutsches Schauspielhaus in Hamburg</orgName>
+                        <orgName ref="pmb61685">Residenz-Theater Berlin</orgName>
                      </org>
                   </listOrg>
                </desc>
@@ -170,13 +164,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
+                        <placeName ref="pmb258929">Westerwede</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb258929">Westerwede</placeName>
+                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
                      </place>
                   </listPlace>
                </desc>

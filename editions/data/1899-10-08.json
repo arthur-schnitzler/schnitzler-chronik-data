@@ -199,14 +199,14 @@
  "pmb3"}
  ,  {
  "placeName":
- "Grand Hotel Britannia",
- "ref":
- "pmb40837"}
- ,  {
- "placeName":
  "Wien",
  "ref":
  "pmb50"}
+ ,  {
+ "placeName":
+ "Grand Hotel Britannia",
+ "ref":
+ "pmb40837"}
  ,  {
  "placeName":
  "Hotel Savoy [Berlin]",
@@ -250,6 +250,11 @@
  "pmb12740"},
  {
  "persName":
+ "Otto Brahm",
+ "ref":
+ "pmb10986"},
+ {
+ "persName":
  "Paul Goldmann",
  "ref":
  "pmb11485"},
@@ -262,24 +267,19 @@
  "persName":
  "Elisabeth Steinrück",
  "ref":
- "pmb2315"},
- {
- "persName":
- "Otto Brahm",
- "ref":
- "pmb10986"}],
+ "pmb2315"}],
  "listBibl":
   [
  {
  "title":
- "Das Vermächtnis. Schauspiel in drei Akten",
- "ref":
- "pmb30219"}
- ,  {
- "title":
  "Der Schleier der Beatrice. Schauspiel in fünf Akten",
  "ref":
  "pmb29857"}
+ ,  {
+ "title":
+ "Das Vermächtnis. Schauspiel in drei Akten",
+ "ref":
+ "pmb30219"}
  ],
  "listPlace":
   [
@@ -290,14 +290,24 @@
  "pmb168"}
  ,  {
  "placeName":
+ "Florenz",
+ "ref":
+ "pmb263"}
+ ,  {
+ "placeName":
  "Wien",
  "ref":
  "pmb50"}
  ,  {
  "placeName":
- "Luzern",
+ "Tiefer Graben 23",
  "ref":
- "pmb967"}
+ "pmb207296"}
+ ,  {
+ "placeName":
+ "Hotel Savoy [Berlin]",
+ "ref":
+ "pmb545"}
  ]
 }
 }, {
@@ -375,11 +385,6 @@
  "pmb146"}
  ,  {
  "placeName":
- "Berlin",
- "ref":
- "pmb168"}
- ,  {
- "placeName":
  "Florenz",
  "ref":
  "pmb263"}
@@ -393,6 +398,11 @@
  "Wien",
  "ref":
  "pmb50"}
+ ,  {
+ "placeName":
+ "Berlin",
+ "ref":
+ "pmb168"}
  ],
  "listOrg":
   [

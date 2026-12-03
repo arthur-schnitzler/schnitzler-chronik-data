@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -113,9 +113,6 @@
                         <placeName ref="pmb14">Burgtheater</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
                      </place>
                      <place>
@@ -129,6 +126,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -145,13 +145,10 @@
                         <persName ref="pmb11673">Herzl, Theodor</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2980">Miguel de Cervantes Saavedra</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb11036">Max Eugen Burckhard</persName>
                      </person>
                      <person>
-                        <persName ref="pmb94369">Emil Gött</persName>
+                        <persName ref="pmb2980">Miguel de Cervantes Saavedra</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -161,10 +158,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb14">Burgtheater</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb14">Burgtheater</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb296731">8, rue de Monceau</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -202,7 +202,7 @@
                <desc>
                   <listBibl>
                      <bibl>
-                        <title key="pmb31417">The Tragedy of Julius Caesar</title>
+                        <title key="pmb420804">Julius Cäsar</title>
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                   </listBibl>

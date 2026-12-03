@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -124,6 +124,9 @@
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
+                        <placeName ref="pmb625191">Poste centrali</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb723">Wildbad Waldbrunn</placeName>
                      </place>
                      <place>
@@ -134,6 +137,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb954">Trient</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb333628">Gasthof und Pension Waldsacker</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -176,7 +182,7 @@
                         <title ref="pmb29865">Die Frau mit dem Dolche</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb29957">Lebendige Stunden</title>
+                        <title ref="pmb29957">Lebendige Stunden. Schauspiel in einem Aufzug</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb29985">Der einsame Weg. Schauspiel in fünf Akten</title>
@@ -248,7 +254,7 @@
                         <title ref="pmb29865">Die Frau mit dem Dolche</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb29957">Lebendige Stunden</title>
+                        <title ref="pmb29957">Lebendige Stunden. Schauspiel in einem Aufzug</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb29985">Der einsame Weg. Schauspiel in fünf Akten</title>
@@ -297,6 +303,12 @@
                      <place>
                         <placeName ref="pmb44278">Pörtschach am Wörthersee</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb231623">Kochgasse 32</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb333628">Gasthof und Pension Waldsacker</placeName>
+                     </place>
                   </listPlace>
                   <listOrg>
                      <org>
@@ -320,13 +332,13 @@
                         <persName ref="pmb12740">Schwarzkopf, Gustav</persName>
                      </person>
                      <person>
-                        <persName ref="pmb88525">Adele Schreiber</persName>
+                        <persName ref="pmb11485">Paul Goldmann</persName>
                      </person>
                      <person>
                         <persName ref="pmb24919">Geza Silberer</persName>
                      </person>
                      <person>
-                        <persName ref="pmb11485">Paul Goldmann</persName>
+                        <persName ref="pmb88525">Adele Schreiber</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -336,19 +348,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb946">Vahrn</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb40260">Bozen</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb428">Welsberg-Taisten</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb40260">Bozen</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb954">Trient</placeName>
+                        <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb723">Wildbad Waldbrunn</placeName>
@@ -357,7 +363,19 @@
                         <placeName ref="pmb724">Pustertal</placeName>
                      </place>
                      <place>
+                        <placeName ref="pmb946">Vahrn</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb954">Trient</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb987">Toblach</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb333628">Gasthof und Pension Waldsacker</placeName>
                      </place>
                   </listPlace>
                </desc>

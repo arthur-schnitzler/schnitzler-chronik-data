@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -109,13 +109,10 @@
                         <persName ref="pmb2167">Felix Salten</persName>
                      </person>
                      <person>
-                        <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb10863">Richard Beer-Hofmann</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2412">William Shakespeare</persName>
+                        <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -129,16 +126,22 @@
                         <title ref="pmb29823">Das Märchen. Schauspiel in drei Aufzügen</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb32402">Mit tausend Masten. Roman</title>
+                        <title ref="pmb31645">Schwarzgelbe Reitergeschichten</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb31649">Auf gerettetem Kahn. Roman</title>
                      </bibl>
                      <bibl>
+                        <title ref="pmb32402">Mit tausend Masten. Roman</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb334616">Kinder der Weltstadt. Wiener Roman</title>
+                     </bibl>
+                     <bibl>
                         <title ref="pmb336849">»Die Juckerkomtesse«</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb31645">Schwarzgelbe Reitergeschichten</title>
+                        <title ref="pmb336853">»Mit tausend Masken.« – »Auf gerettetem Kahn.«</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb336860">»Schwarzgelbe Reitergeschichten«</title>
@@ -147,41 +150,38 @@
                         <title ref="pmb41466">Allgemeine Kunst-Chronik</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb336853">»Mit tausend Masken.« – »Auf gerettetem Kahn.«</title>
-                     </bibl>
-                     <bibl>
-                        <title ref="pmb334616">Kinder der Weltstadt. Wiener Roman</title>
-                     </bibl>
-                     <bibl>
                         <title ref="pmb30009">Hamlet</title>
                      </bibl>
                   </listBibl>
                   <listPlace>
                      <place>
+                        <placeName ref="pmb18">Lessing-Theater</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb182">Paris</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb336799">18, rue Clément-Marot</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb18">Lessing-Theater</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb336799">rue Clément-Marot, 18</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb168">Berlin</placeName>
+                        <placeName ref="pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
+                     <org>
+                        <orgName ref="pmb29360">Allgemeine Kunst-Chronik</orgName>
+                     </org>
                      <org>
                         <orgName ref="pmb35053">Lessing-Theater</orgName>
                      </org>
                      <org>
                         <orgName ref="pmb36430">Volkstheater</orgName>
-                     </org>
-                     <org>
-                        <orgName ref="pmb29360">Allgemeine Kunst-Chronik</orgName>
                      </org>
                   </listOrg>
                </desc>

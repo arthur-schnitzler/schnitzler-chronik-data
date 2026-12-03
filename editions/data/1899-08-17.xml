@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -115,9 +115,6 @@
                         <placeName ref="pmb40788">Villa Platzer</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
@@ -128,6 +125,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb263516">Bahnhof Bad Aussee</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -204,9 +204,6 @@
                         <placeName ref="pmb213">Bad Ischl</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb682">Dubrovnik</placeName>
                      </place>
                      <place>
@@ -214,6 +211,12 @@
                      </place>
                      <place>
                         <placeName ref="pmb45258">München</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb211428">Wattmanngasse 11</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -238,16 +241,22 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2157">Leo Ebermann</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb11882">Hans Kapper</persName>
                      </person>
                      <person>
                         <persName ref="pmb12618">Adele Sandrock</persName>
                      </person>
                      <person>
+                        <persName ref="pmb2157">Leo Ebermann</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb6487">Bernhard Buchbinder</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb10863">Richard Beer-Hofmann</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb13055">Jakob Wassermann</persName>
                      </person>
                      <person>
                         <persName ref="pmb24420">Hans Schnitzler</persName>
@@ -255,13 +264,13 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb213">Bad Ischl</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb247508">Predazzo</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb30">Salzburg</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb44311">San Martino di Castrozza</placeName>
@@ -270,10 +279,13 @@
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb30">Salzburg</placeName>
+                        <placeName ref="pmb50825">Tiefer Graben</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50825">Tiefer Graben</placeName>
+                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
                      </place>
                   </listPlace>
                </desc>

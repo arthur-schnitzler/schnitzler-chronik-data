@@ -104,11 +104,6 @@
  "pmb168"}
  ,  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
  "London",
  "ref":
  "pmb224"}
@@ -137,6 +132,11 @@
  "Südtirol",
  "ref":
  "pmb969"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
  ]
 }
 }, {
@@ -167,27 +167,17 @@
  "pmb2121"},
  {
  "persName":
- "Otto Eppens",
- "ref":
- "pmb4124"},
- {
- "persName":
  "Olga Schnitzler",
  "ref":
- "pmb2173"}],
+ "pmb2173"},
+ {
+ "persName":
+ "Otto Eppens",
+ "ref":
+ "pmb4124"}],
  "listPlace":
   [
  {
- "placeName":
- "Tiefer Graben 23",
- "ref":
- "pmb207296"}
- ,  {
- "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
  "placeName":
  "Zum silbernen Brunnen",
  "ref":
@@ -197,6 +187,16 @@
  "Hamburg",
  "ref":
  "pmb506"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
+ ,  {
+ "placeName":
+ "Tiefer Graben 23",
+ "ref":
+ "pmb207296"}
  ],
  "listOrg":
   [
@@ -224,6 +224,11 @@
  {
  "placeName":
  "XVIII., Währing",
+ "ref":
+ ""}
+ ,  {
+ "placeName":
+ "XIX., Döbling",
  "ref":
  ""}
  ,  {

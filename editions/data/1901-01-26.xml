@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -79,6 +79,50 @@
                <idno type="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/entry__1901-01-26.html</idno>
             </event>
             <event when-iso="1901-01-26">
+               <head>Arthur Schnitzler an Otto Brahm, 26. 1. 1901</head>
+               <desc>
+                  <listPerson>
+                     <person>
+                        <persName ref="pmb2121">Schnitzler, Arthur</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb10986">Brahm, Otto</persName>
+                     </person>
+                  </listPerson>
+                  <listBibl>
+                     <bibl>
+                        <title ref="pmb29843">Der grüne Kakadu. Groteske in einem Akt</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb29951">Zum großen Wurstel. Burleske in einem Akt</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb29865">Die Frau mit dem Dolche</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb29869">Literatur</title>
+                     </bibl>
+                  </listBibl>
+                  <listPlace>
+                     <place>
+                        <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb3">Deutsches Theater Berlin</placeName>
+                     </place>
+                  </listPlace>
+                  <listOrg>
+                     <org>
+                        <orgName ref="pmb36430">Volkstheater</orgName>
+                     </org>
+                  </listOrg>
+               </desc>
+               <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L04547.html</idno>
+            </event>
+            <event when-iso="1901-01-26">
                <head>Arthur Schnitzler an Richard Beer-Hofmann, 26. 1. 1901</head>
                <desc>
                   <listPerson>
@@ -91,9 +135,6 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
                      </place>
                      <place>
@@ -104,6 +145,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -125,37 +169,34 @@
                      <person>
                         <persName ref="pmb9941">Sosnosky, Theodor von</persName>
                      </person>
-                     <person>
-                        <persName ref="pmb11740">Hugo von Hofmannsthal</persName>
-                     </person>
                   </listPerson>
                   <listBibl>
                      <bibl>
                         <title ref="pmb29855">Reigen. Zehn Dialoge</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb334964">»Jung-Wien«. Studienblätter</title>
-                     </bibl>
-                     <bibl>
-                        <title ref="pmb334898">Norddeutsche Allgemeine Zeitung</title>
-                     </bibl>
-                     <bibl>
-                        <title ref="pmb29935">Anatol</title>
+                        <title ref="pmb29833">Die Toten schweigen</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb29917">Liebelei. Schauspiel in drei Akten</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb31965">Die drei Elixire</title>
+                        <title ref="pmb29935">Anatol</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb30117">Sterben. Novelle</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb33806">Ein Abschied</title>
+                        <title ref="pmb31965">Die drei Elixire</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb29833">Die Toten schweigen</title>
+                        <title ref="pmb334898">Norddeutsche Allgemeine Zeitung</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb334964">»Jung-Wien«. Studienblätter</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb33806">Ein Abschied</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb41321">Neues Wiener Tagblatt</title>
@@ -163,10 +204,10 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb48393">Kremsmünster</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb48393">Kremsmünster</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>

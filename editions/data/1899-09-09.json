@@ -89,11 +89,6 @@
  "pmb213"}
  ,  {
  "placeName":
- "Hotel und Pension Rudolfshöhe (Leopold Petter)",
- "ref":
- "pmb414"}
- ,  {
- "placeName":
  "Sachsenburg",
  "ref":
  "pmb41430"}
@@ -122,6 +117,11 @@
  "Vahrn",
  "ref":
  "pmb946"}
+ ,  {
+ "placeName":
+ "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+ "ref":
+ "pmb414"}
  ]
 }
 }, {
@@ -159,11 +159,6 @@
  "pmb213"}
  ,  {
  "placeName":
- "Hotel und Pension Rudolfshöhe (Leopold Petter)",
- "ref":
- "pmb414"}
- ,  {
- "placeName":
  "Sachsenburg",
  "ref":
  "pmb41430"}
@@ -187,6 +182,11 @@
  "Vahrn",
  "ref":
  "pmb946"}
+ ,  {
+ "placeName":
+ "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+ "ref":
+ "pmb414"}
  ]
 }
 }, {
@@ -217,69 +217,14 @@
  "pmb12740"},
  {
  "persName":
- "Hugo von Hofmannsthal",
- "ref":
- "pmb11740"},
- {
- "persName":
- "Marie Elsinger",
- "ref":
- "pmb2938"},
- {
- "persName":
- "Gilbert Otto Neumann-Hofer",
- "ref":
- "pmb12348"},
- {
- "persName":
- "Marie Glümer",
- "ref":
- "pmb14953"},
- {
- "persName":
- "Otto Brahm",
- "ref":
- "pmb10986"},
- {
- "persName":
- "Auguste Mercier",
- "ref":
- "pmb42048"},
- {
- "persName":
- "Leo Ebermann",
- "ref":
- "pmb2157"},
- {
- "persName":
  "Richard Beer-Hofmann",
  "ref":
  "pmb10863"},
  {
  "persName":
- "Gerhart Hauptmann",
+ "Otto Brahm",
  "ref":
- "pmb11617"},
- {
- "persName":
- "Gustav Maran",
- "ref":
- "pmb12179"},
- {
- "persName":
- "Karl Kraus",
- "ref":
- "pmb11988"},
- {
- "persName":
- "Jacques Offenbach",
- "ref":
- "pmb9131"},
- {
- "persName":
- "Karl Lueger",
- "ref":
- "pmb3561"},
+ "pmb10986"},
  {
  "persName":
  "Ernst Vergani",
@@ -292,9 +237,59 @@
  "pmb114834"},
  {
  "persName":
- "Alfred Dreyfus",
+ "Gerhart Hauptmann",
  "ref":
- "pmb4216"},
+ "pmb11617"},
+ {
+ "persName":
+ "Hugo von Hofmannsthal",
+ "ref":
+ "pmb11740"},
+ {
+ "persName":
+ "Karl Kraus",
+ "ref":
+ "pmb11988"},
+ {
+ "persName":
+ "Gustav Maran",
+ "ref":
+ "pmb12179"},
+ {
+ "persName":
+ "Gilbert Otto Neumann-Hofer",
+ "ref":
+ "pmb12348"},
+ {
+ "persName":
+ "Marie Glümer",
+ "ref":
+ "pmb14953"},
+ {
+ "persName":
+ "Leo Ebermann",
+ "ref":
+ "pmb2157"},
+ {
+ "persName":
+ "Marie Elsinger",
+ "ref":
+ "pmb2938"},
+ {
+ "persName":
+ "Karl Lueger",
+ "ref":
+ "pmb3561"},
+ {
+ "persName":
+ "Auguste Mercier",
+ "ref":
+ "pmb42048"},
+ {
+ "persName":
+ "Jacques Offenbach",
+ "ref":
+ "pmb9131"},
  {
  "persName":
  "Josef Kainz",
@@ -302,14 +297,24 @@
  "pmb11851"},
  {
  "persName":
+ "Guy de Maupassant",
+ "ref":
+ "pmb12201"},
+ {
+ "persName":
+ "Alfred Dreyfus",
+ "ref":
+ "pmb4216"},
+ {
+ "persName":
  "Maria von Berks",
  "ref":
  "pmb94876"},
  {
  "persName":
- "Guy de Maupassant",
+ "Rudolf Raimann",
  "ref":
- "pmb12201"},
+ "pmb102199"},
  {
  "persName":
  "Johanna Bergmeister",
@@ -319,17 +324,7 @@
  "persName":
  "Helene Samek",
  "ref":
- "pmb23934"},
- {
- "persName":
- "Rudolf Raimann",
- "ref":
- "pmb102199"},
- {
- "persName":
- "Julius Szeps",
- "ref":
- "pmb25793"}],
+ "pmb23934"}],
  "listBibl":
   [
  {
@@ -369,27 +364,22 @@
  "pmb30005"}
  ,  {
  "title":
- "?? [Versdrama für Josef Kainz]",
- "ref":
- "pmb333854"}
- ,  {
- "title":
  "Der Graf von Charolais. Ein Trauerspiel",
  "ref":
  "pmb30233"}
+ ,  {
+ "title":
+ "?? [Versdrama für Josef Kainz]",
+ "ref":
+ "pmb333854"}
  ],
  "listPlace":
   [
  {
  "placeName":
- "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+ "Berlin",
  "ref":
- "pmb414"}
- ,  {
- "placeName":
- "Tiefer Graben 23",
- "ref":
- "pmb207296"}
+ "pmb168"}
  ,  {
  "placeName":
  "Altaussee",
@@ -397,14 +387,19 @@
  "pmb34401"}
  ,  {
  "placeName":
+ "Hotel und Pension Rudolfshöhe (Leopold Petter)",
+ "ref":
+ "pmb414"}
+ ,  {
+ "placeName":
  "München",
  "ref":
  "pmb45258"}
  ,  {
  "placeName":
- "Berlin",
+ "Postamt München I Provisorum [1899]",
  "ref":
- "pmb168"}
+ "pmb510717"}
  ,  {
  "placeName":
  "Frankreich",
@@ -420,6 +415,11 @@
  "Lehártheater",
  "ref":
  "pmb1179"}
+ ,  {
+ "placeName":
+ "Tiefer Graben 23",
+ "ref":
+ "pmb207296"}
  ],
  "listOrg":
   [

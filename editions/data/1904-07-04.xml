@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -96,6 +96,72 @@
                <idno type="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/entry__1904-07-04.html</idno>
             </event>
             <event when-iso="1904-07-04">
+               <head>Hermione von Preuschen an Arthur Schnitzler, 4. 7. 1904</head>
+               <desc>
+                  <listPerson>
+                     <person>
+                        <persName ref="pmb364617">Preuschen, Hermione von</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2121">Schnitzler, Arthur</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb10762">Lou Andreas-Salomé</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb11461">Johann Wolfgang von Goethe</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb12358">Friedrich Nietzsche</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb511060">Inge Assunta Westpfahl</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb511067">Helga Gericke</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb5420">Friedrich Carl Andreas</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb9531">Rainer Maria Rilke</persName>
+                     </person>
+                  </listPerson>
+                  <listBibl>
+                     <bibl>
+                        <title ref="pmb31099">Clavigo</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb510974">Der Roman meines Lebens. Ein Frauenleben um die Jahrhundertwende</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb340411">Kürschners Deutscher Literatur-Kalender</title>
+                     </bibl>
+                  </listBibl>
+                  <listPlace>
+                     <place>
+                        <placeName ref="pmb61048">Schmargendorf</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb340535">Villa Waldfrieden</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb34438">Russland</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb42325">Göttingen</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb510969">Heiligendammerstraße 7</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     </place>
+                  </listPlace>
+               </desc>
+               <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L04552.html</idno>
+            </event>
+            <event when-iso="1904-07-04">
                <head>Richard Beer-Hofmann an Arthur Schnitzler, 4. 7. 1904</head>
                <desc>
                   <listPerson>
@@ -114,9 +180,6 @@
                         <placeName ref="pmb30">Salzburg</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb415">Bad Aussee</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb45105">Gaisberg</placeName>
                      </place>
                      <place>
@@ -124,6 +187,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb415">Bad Aussee</placeName>
                      </place>
                   </listPlace>
                </desc>

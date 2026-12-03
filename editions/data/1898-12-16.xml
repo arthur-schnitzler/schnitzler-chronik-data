@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -102,9 +102,6 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
                      </place>
                      <place>
@@ -118,6 +115,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -150,13 +150,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb49">Café Pfob</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -194,7 +194,7 @@
                <desc>
                   <listOrg>
                      <org role="veranstaltet von">
-                        <orgName key="pmb195426">Böhmisches Quartett</orgName>
+                        <orgName key="pmb195426">Böhmisches Streichquartett</orgName>
                      </org>
                   </listOrg>
                   <listPerson>
@@ -204,7 +204,7 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer Saal</placeName>
+                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
                         <location>
                            <geo>48,209167 16,366111</geo>
                         </location>

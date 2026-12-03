@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -97,16 +97,13 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
-                        <persName ref="pmb258927">Carl Sieber</persName>
+                        <persName ref="pmb10815">Hermann Bahr</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb119608">Martin Zickel</persName>
                      </person>
                      <person>
                         <persName ref="pmb12692">Heinrich Schnitzler</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb4342">Sándor Wolf</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb10815">Hermann Bahr</persName>
                      </person>
                      <person>
                         <persName ref="pmb12790">Isidor Singer</persName>
@@ -115,10 +112,13 @@
                         <persName ref="pmb13055">Jakob Wassermann</persName>
                      </person>
                      <person>
+                        <persName ref="pmb258927">Carl Sieber</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb2598">Sigmund Lautenburg</persName>
                      </person>
                      <person>
-                        <persName ref="pmb119608">Martin Zickel</persName>
+                        <persName ref="pmb4342">Sándor Wolf</persName>
                      </person>
                      <person>
                         <persName ref="pmb10762">Lou Andreas-Salomé</persName>
@@ -131,10 +131,7 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                        <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb258929">Westerwede</placeName>
@@ -143,7 +140,10 @@
                         <placeName ref="pmb45258">München</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168">Berlin</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb364288">Westerweder Straße 12</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -151,13 +151,13 @@
                         <orgName ref="pmb29209">Die Zeit. Wiener Wochenschrift [Redaktion]</orgName>
                      </org>
                      <org>
+                        <orgName ref="pmb29277">Steyrermühl</orgName>
+                     </org>
+                     <org>
                         <orgName ref="pmb29414">Neues Wiener Tagblatt</orgName>
                      </org>
                      <org>
                         <orgName ref="pmb29421">Österreichische Volks-Zeitung</orgName>
-                     </org>
-                     <org>
-                        <orgName ref="pmb29277">Steyrermühl</orgName>
                      </org>
                   </listOrg>
                </desc>

@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -108,6 +108,71 @@
                   </listPlace>
                </desc>
                <idno type="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/entry__1904-06-04.html</idno>
+            </event>
+            <event when-iso="1904-06-04">
+               <head>Hermione von Preuschen an Arthur Schnitzler, 4. 6. 1904</head>
+               <desc>
+                  <listPerson>
+                     <person>
+                        <persName ref="pmb364617">Preuschen, Hermione von</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2121">Schnitzler, Arthur</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb3718">
+      Diogenes
+  </persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb10762">Lou Andreas-Salomé</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb12170">Heinrich Mann</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb4079">Publius Ovidius Naso</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2173">Olga Schnitzler</persName>
+                     </person>
+                  </listPerson>
+                  <listBibl>
+                     <bibl>
+                        <title ref="pmb33430">Ein Reigen</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb510766">Ars amatoria</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb340411">Kürschners Deutscher Literatur-Kalender</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb510974">Der Roman meines Lebens. Ein Frauenleben um die Jahrhundertwende</title>
+                     </bibl>
+                  </listBibl>
+                  <listPlace>
+                     <place>
+                        <placeName ref="pmb505">Athen</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb61048">Schmargendorf</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb966">Istanbul</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb340535">Villa Waldfrieden</placeName>
+                     </place>
+                  </listPlace>
+               </desc>
+               <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L04551.html</idno>
             </event>
             <event when-iso="1904-06-04">
                <head corresp="#pmb50">Wien</head>

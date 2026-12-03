@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -116,28 +116,28 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb38096">Opatija</placeName>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb334003">Pension Wiener Heim</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb68">XVIII., Währing</placeName>
+                        <placeName ref="pmb38096">Opatija</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
+                        <placeName ref="pmb68">XVIII., Währing</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb92361">Laßnitzhöhe</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb860">Graz</placeName>
+                        <placeName ref="pmb335115">Bahnhof Laßnitzthal</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb335115">Bahnhof Laßnitzthal</placeName>
+                        <placeName ref="pmb860">Graz</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -166,6 +166,14 @@
                      <place corresp="#69">
                         <placeName>XIX., Döbling</placeName>
                         <listPlace>
+                           <place corresp="#pmb169">
+                              <placeName>Pötzleinsdorf</placeName>
+                              <listPlace>
+                                 <place corresp="#pmb147205">
+                                    <placeName>Zum weißen Lamm</placeName>
+                                 </place>
+                              </listPlace>
+                           </place>
                            <place corresp="#pmb841">
                               <placeName>Döblinger Friedhof</placeName>
                            </place>

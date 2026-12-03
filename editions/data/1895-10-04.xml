@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -115,6 +115,9 @@
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb561">Redaktion der »Zeit«</placeName>
+                     </place>
                   </listPlace>
                   <listOrg>
                      <org>
@@ -148,13 +151,16 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb231658">Günthergasse 1</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb561">Redaktion der »Zeit«</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -204,8 +210,8 @@
                      </person>
                      <person>
                         <persName ref="pmb42528">
-                  Meichl
-               </persName>
+      Meichl
+  </persName>
                      </person>
                      <person>
                         <persName ref="pmb43168">Julius Ott</persName>
@@ -236,13 +242,10 @@
                         <placeName ref="pmb151">Deutschland</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb175">Amerika</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb42505">Schifflände</placeName>
+                        <placeName ref="pmb42505">Schifflände 30</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb42535">Schwechat</placeName>
@@ -251,10 +254,10 @@
                         <placeName ref="pmb43435">Schweiz</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb484">Zürich</placeName>
+                        <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>

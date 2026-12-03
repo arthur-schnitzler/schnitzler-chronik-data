@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -99,6 +99,12 @@
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb211428">Wattmanngasse 11</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb44982">Kurhaus Rudolfsbad</placeName>
+                     </place>
                   </listPlace>
                   <listOrg>
                      <org>
@@ -119,16 +125,10 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
-                        <persName ref="pmb24648">Max Schwarzkopf</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb11402">Ludwig Ganghofer</persName>
                      </person>
                      <person>
-                        <persName ref="pmb335064">Katharina Ganghofer</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb2157">Leo Ebermann</persName>
+                        <persName ref="pmb11406">Julius von Gans-Ludassy</persName>
                      </person>
                      <person>
                         <persName ref="pmb11882">Hans Kapper</persName>
@@ -137,16 +137,22 @@
                         <persName ref="pmb11988">Karl Kraus</persName>
                      </person>
                      <person>
-                        <persName ref="pmb11406">Julius von Gans-Ludassy</persName>
+                        <persName ref="pmb2157">Leo Ebermann</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb24648">Max Schwarzkopf</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb335064">Katharina Ganghofer</persName>
                      </person>
                      <person>
                         <persName ref="pmb12701">Louise Schnitzler</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2461">Gisela Hajek</persName>
+                        <persName ref="pmb24423">Helene Schnitzler</persName>
                      </person>
                      <person>
-                        <persName ref="pmb24423">Helene Schnitzler</persName>
+                        <persName ref="pmb2461">Gisela Hajek</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -159,13 +165,16 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb483">Reichenau an der Rax</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb44982">Kurhaus Rudolfsbad</placeName>
                      </place>
                   </listPlace>
                </desc>

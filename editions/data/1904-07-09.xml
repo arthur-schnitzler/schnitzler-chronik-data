@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -139,13 +139,13 @@
                         <placeName ref="pmb365223">18/1 Post- und Telegraphenamt 110</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb305739">Bad Fusch</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -166,8 +166,13 @@
                      <place corresp="#69">
                         <placeName>XIX., Döbling</placeName>
                         <listPlace>
-                           <place corresp="#pmb231941">
-                              <placeName>Starkfriedgasse 12</placeName>
+                           <place corresp="#pmb169">
+                              <placeName>Pötzleinsdorf</placeName>
+                              <listPlace>
+                                 <place corresp="#pmb231941">
+                                    <placeName>Starkfriedgasse 12</placeName>
+                                 </place>
+                              </listPlace>
                            </place>
                         </listPlace>
                      </place>

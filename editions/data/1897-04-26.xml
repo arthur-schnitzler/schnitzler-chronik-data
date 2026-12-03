@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -136,7 +136,7 @@
                         <placeName ref="pmb365214">1/1 Post- und Telegraphenamt 1</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb365463">51 Bureau de poste La Fayette, 35</placeName>
+                        <placeName ref="pmb365463">51 Bureau de poste, rue La Fayette, 35</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb39678">Musée du Louvre</placeName>
@@ -265,6 +265,9 @@
                      <place>
                         <placeName ref="pmb592">5, rue de Maubeuge</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb199347">Hörlgasse 16</placeName>
+                     </place>
                   </listPlace>
                </desc>
                <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L02963.html</idno>
@@ -282,12 +285,6 @@
                      <person>
                         <persName ref="pmb3787">Ermete Zacconi</persName>
                      </person>
-                     <person>
-                        <persName ref="pmb13088">Edmund Wengraf</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb2509">Heinrich Osten</persName>
-                     </person>
                   </listPerson>
                   <listBibl>
                      <bibl>
@@ -299,22 +296,22 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb365463">51 Bureau de poste La Fayette, 35</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb365214">1/1 Post- und Telegraphenamt 1</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb592">5, rue de Maubeuge</placeName>
+                        <placeName ref="pmb182">Paris</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb207296">Tiefer Graben 23</placeName>
                      </place>
                      <place>
+                        <placeName ref="pmb365214">1/1 Post- und Telegraphenamt 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb365463">51 Bureau de poste, rue La Fayette, 35</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb182">Paris</placeName>
+                        <placeName ref="pmb592">5, rue de Maubeuge</placeName>
                      </place>
                   </listPlace>
                </desc>

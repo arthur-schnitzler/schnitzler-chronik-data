@@ -181,11 +181,6 @@
  "pmb146"}
  ,  {
  "placeName":
- "Ordination Arthur Schnitzler [Bösendorferstraße 11]",
- "ref":
- "pmb167789"}
- ,  {
- "placeName":
  "Paris",
  "ref":
  "pmb182"}
@@ -214,6 +209,11 @@
  "Berlin",
  "ref":
  "pmb168"}
+ ,  {
+ "placeName":
+ "Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11",
+ "ref":
+ "pmb167789"}
  ],
  "listOrg":
   [
@@ -256,6 +256,52 @@
  "subtype":
  "schnitzler-kultur",
  "filename":
+ "pmb336761",
+ "idno":
+ "https://schnitzler-kultur.acdh.oeaw.ac.at/pmb336761.html",
+ "head":
+ "Private Lesung von Gestern, 9.10.1892",
+ "desc":
+{"listBibl":
+  [
+ {
+ "title":
+ "Gestern. Dramatische Studie in einem Akt in Versen",
+ "ref":
+ ""}
+ ],
+ "listPerson":
+  [
+{
+ "persName":
+ "Richard Beer-Hofmann",
+ "ref":
+ ""},
+ {
+ "persName":
+ "Arthur Schnitzler",
+ "ref":
+ ""},
+ {
+ "persName":
+ "Hugo von Hofmannsthal",
+ "ref":
+ ""}],
+ "listPlace":
+  [
+ {
+ "placeName":
+ "Wollzeile 15 (»Berthahof«)",
+ "ref":
+ ""}
+ ]
+}
+}, {
+ "type":
+ "URL",
+ "subtype":
+ "schnitzler-kultur",
+ "filename":
  "pmb208577",
  "idno":
  "https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208577.html",
@@ -279,7 +325,7 @@
  ""}
  ,  {
  "title":
- "Gringoire. Oper in einem Akt",
+ "Gringoire. Oper in einem Akt, op. 66",
  "ref":
  ""}
  ],

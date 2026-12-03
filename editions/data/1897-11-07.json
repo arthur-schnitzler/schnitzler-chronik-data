@@ -83,11 +83,6 @@
   [
  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
  "Wollzeile 15 (»Berthahof«)",
  "ref":
  "pmb190427"}
@@ -106,6 +101,11 @@
  "Wien",
  "ref":
  "pmb50"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
  ]
 }
 }, {
@@ -130,6 +130,47 @@
  ,  {
  "placeName":
  "I., Innere Stadt",
+ "ref":
+ ""}
+ ]
+}
+}, {
+ "type":
+ "URL",
+ "subtype":
+ "schnitzler-kultur",
+ "filename":
+ "pmb365145",
+ "idno":
+ "https://schnitzler-kultur.acdh.oeaw.ac.at/pmb365145.html",
+ "head":
+ "1. Abonnement-Concert des k.k. Hofopernorchesters unter der Leitung von Hans Richter, 7.11.1897",
+ "desc":
+{"listOrg":
+  [
+ {
+ "orgName":
+ "Wiener Staatsoper. Orchester",
+ "ref":
+ ""}
+ ],
+ "listPerson":
+  [
+{
+ "persName":
+ "Arthur Schnitzler",
+ "ref":
+ ""},
+ {
+ "persName":
+ "Hans Richter",
+ "ref":
+ ""}],
+ "listPlace":
+  [
+ {
+ "placeName":
+ "Musikverein",
  "ref":
  ""}
  ]

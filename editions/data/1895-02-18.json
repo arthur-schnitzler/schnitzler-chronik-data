@@ -66,29 +66,9 @@
  "pmb11673"},
  {
  "persName":
- "Friedrich Schik",
+ "Otto Brahm",
  "ref":
- "pmb2420"},
- {
- "persName":
- "Oskar Blumenthal",
- "ref":
- "pmb14328"},
- {
- "persName":
- "Adam Müller-Guttenbrunn",
- "ref":
- "pmb12331"},
- {
- "persName":
- "Emerich von Bukovics",
- "ref":
- "pmb2161"},
- {
- "persName":
- "Sigmund Geiringer",
- "ref":
- "pmb28040"},
+ "pmb10986"},
  {
  "persName":
  "Karl Langkammer",
@@ -96,26 +76,46 @@
  "pmb12037"},
  {
  "persName":
- "Otto Brahm",
+ "Adam Müller-Guttenbrunn",
  "ref":
- "pmb10986"},
+ "pmb12331"},
  {
  "persName":
- "Hugo Wittmann",
+ "Oskar Blumenthal",
  "ref":
- "pmb2739"}],
+ "pmb14328"},
+ {
+ "persName":
+ "Emerich von Bukovics",
+ "ref":
+ "pmb2161"},
+ {
+ "persName":
+ "Friedrich Schik",
+ "ref":
+ "pmb2420"},
+ {
+ "persName":
+ "Sigmund Geiringer",
+ "ref":
+ "pmb28040"}],
  "listBibl":
   [
  {
  "title":
- "Das neue Ghetto. Schauspiel in vier Acten",
- "ref":
- "pmb76499"}
- ,  {
- "title":
  "Pariser Theater. (»Heimat« von Sudermann)",
  "ref":
  "pmb298657"}
+ ,  {
+ "title":
+ "Liebelei. Schauspiel in drei Akten",
+ "ref":
+ "pmb29917"}
+ ,  {
+ "title":
+ "Das neue Ghetto. Schauspiel in vier Acten",
+ "ref":
+ "pmb76499"}
  ,  {
  "title":
  "Tabarin. Schauspiel in einem Act. Frei nach Catulle Mendès",
@@ -126,19 +126,14 @@
  "Wilddiebe. Lustspiel in vier Akten",
  "ref":
  "pmb76502"}
- ,  {
- "title":
- "Liebelei. Schauspiel in drei Akten",
- "ref":
- "pmb29917"}
  ],
  "listPlace":
   [
  {
  "placeName":
- "Wien",
+ "Berlin",
  "ref":
- "pmb50"}
+ "pmb168"}
  ,  {
  "placeName":
  "Paris",
@@ -146,9 +141,14 @@
  "pmb182"}
  ,  {
  "placeName":
- "Berlin",
+ "Frankgasse 1",
  "ref":
- "pmb168"}
+ "pmb168934"}
+ ,  {
+ "placeName":
+ "37 Bureau de poste, boulevard Malesherbes, 101",
+ "ref":
+ "pmb415039"}
  ],
  "listOrg":
   [
@@ -159,14 +159,9 @@
  "pmb29351"}
  ,  {
  "orgName":
- "Raimund-Theater",
+ "Deutsches Theater Berlin",
  "ref":
- "pmb39666"}
- ,  {
- "orgName":
- "Volkstheater",
- "ref":
- "pmb36430"}
+ "pmb35597"}
  ,  {
  "orgName":
  "Burgtheater",
@@ -174,9 +169,14 @@
  "pmb36247"}
  ,  {
  "orgName":
- "Deutsches Theater Berlin",
+ "Volkstheater",
  "ref":
- "pmb35597"}
+ "pmb36430"}
+ ,  {
+ "orgName":
+ "Raimund-Theater",
+ "ref":
+ "pmb39666"}
  ]
 }
 }, {
@@ -207,14 +207,14 @@
  "pmb11673"},
  {
  "persName":
- "Friedrich Schik",
- "ref":
- "pmb2420"},
- {
- "persName":
  "Oskar Blumenthal",
  "ref":
- "pmb14328"}],
+ "pmb14328"},
+ {
+ "persName":
+ "Friedrich Schik",
+ "ref":
+ "pmb2420"}],
  "listBibl":
   [
  {
@@ -227,9 +227,14 @@
   [
  {
  "placeName":
- "Wien",
+ "Frankgasse 1",
  "ref":
- "pmb50"}
+ "pmb168934"}
+ ,  {
+ "placeName":
+ "37 Bureau de poste, boulevard Malesherbes, 101",
+ "ref":
+ "pmb415039"}
  ]
 }
 }, {
@@ -295,16 +300,6 @@
  "pmb168"}
  ,  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
- "Paris",
- "ref":
- "pmb182"}
- ,  {
- "placeName":
  "München",
  "ref":
  "pmb45258"}
@@ -313,6 +308,11 @@
  "Prag",
  "ref":
  "pmb652"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
  ],
  "listOrg":
   [
@@ -421,11 +421,6 @@
   [
  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
  "München",
  "ref":
  "pmb45258"}
@@ -439,6 +434,11 @@
  "Volkstheater",
  "ref":
  "pmb20"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
  ],
  "listOrg":
   [

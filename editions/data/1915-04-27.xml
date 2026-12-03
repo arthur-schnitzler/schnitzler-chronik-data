@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -109,6 +109,11 @@
                         <listPlace>
                            <place corresp="#pmb516">
                               <placeName>Musikverein</placeName>
+                              <listPlace>
+                                 <place corresp="#pmb405742">
+                                    <placeName>Großer Musikvereinssaal</placeName>
+                                 </place>
+                              </listPlace>
                            </place>
                         </listPlace>
                      </place>
@@ -149,9 +154,9 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb516">Musikverein</placeName>
+                        <placeName role="veranstaltet in" key="pmb405742">Großer Musikvereinssaal</placeName>
                         <location>
-                           <geo>48,201265597319 16,372564182283</geo>
+                           <geo>48,20048888888889 16,37273888888889</geo>
                         </location>
                      </place>
                   </listPlace>

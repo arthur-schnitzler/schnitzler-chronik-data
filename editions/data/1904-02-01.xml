@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -105,9 +105,6 @@
                         <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb44246">Rijeka</placeName>
                      </place>
                      <place>
@@ -117,13 +114,16 @@
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb845">Radolfzell am Bodensee</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb901">Palermo</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb906">Taormina</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb219">Sanatorium Schloss Marbach am Bodensee</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -157,13 +157,13 @@
                         <placeName ref="pmb365223">18/1 Post- und Telegraphenamt 110</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb43882">Türkenschanzstraße</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -196,7 +196,7 @@
                         <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb231945">Porzellangasse 45</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -236,7 +236,7 @@
                <desc>
                   <listOrg>
                      <org role="veranstaltet von">
-                        <orgName key="pmb195426">Böhmisches Quartett</orgName>
+                        <orgName key="pmb195426">Böhmisches Streichquartett</orgName>
                      </org>
                   </listOrg>
                   <listPerson>
@@ -246,7 +246,7 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer Saal</placeName>
+                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
                         <location>
                            <geo>48,209167 16,366111</geo>
                         </location>

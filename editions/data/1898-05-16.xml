@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -101,9 +101,6 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
                      </place>
                      <place>
@@ -117,6 +114,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb14">Burgtheater</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -137,8 +137,8 @@
                      </person>
                      <person>
                         <persName ref="pmb141891">
-                  ?? [Chinesischer Fotograf]
-               </persName>
+      ?? [Chinesischer Fotograf]
+  </persName>
                      </person>
                      <person>
                         <persName ref="pmb26392">Leo Van-Jung</persName>
@@ -176,9 +176,6 @@
                      </place>
                      <place>
                         <placeName ref="pmb118802">Hongkong Hotel</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb37885">Shanghai</placeName>
@@ -227,6 +224,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb151">Deutschland</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -284,6 +284,10 @@
                      <bibl>
                         <title key="pmb42891">Mädchentraum. Spiel in 3 Acten</title>
                         <note type="relation-type">ist Uraufführung von</note>
+                     </bibl>
+                     <bibl>
+                        <title key="pmb42891">Mädchentraum. Spiel in 3 Acten</title>
+                        <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                   </listBibl>
                   <listPerson>

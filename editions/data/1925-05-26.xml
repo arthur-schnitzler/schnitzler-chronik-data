@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -104,20 +104,6 @@
                <head corresp="#pmb50">Wien</head>
                <desc>
                   <listPlace>
-                     <place corresp="#51">
-                        <placeName>I., Innere Stadt</placeName>
-                        <listPlace>
-                           <place corresp="#pmb14">
-                              <placeName>Burgtheater</placeName>
-                           </place>
-                           <place corresp="#pmb235837">
-                              <placeName>Reitschulgasse 2</placeName>
-                           </place>
-                           <place corresp="#pmb733">
-                              <placeName>Allgemeine Boden-Credit-Anstalt</placeName>
-                           </place>
-                        </listPlace>
-                     </place>
                      <place corresp="#59">
                         <placeName>IX., Alsergrund</placeName>
                         <listPlace>
@@ -131,6 +117,25 @@
                         <listPlace>
                            <place corresp="#pmb246974">
                               <placeName>Paul Zsolnay Verlag</placeName>
+                           </place>
+                        </listPlace>
+                     </place>
+                     <place corresp="#51">
+                        <placeName>I., Innere Stadt</placeName>
+                        <listPlace>
+                           <place corresp="#pmb235837">
+                              <placeName>Reitschulgasse 2</placeName>
+                           </place>
+                           <place corresp="#pmb733">
+                              <placeName>Allgemeine Boden-Credit-Anstalt</placeName>
+                           </place>
+                        </listPlace>
+                     </place>
+                     <place corresp="#58">
+                        <placeName>VIII., Josefstadt</placeName>
+                        <listPlace>
+                           <place corresp="#pmb40">
+                              <placeName>Theater in der Josefstadt</placeName>
                            </place>
                         </listPlace>
                      </place>
@@ -151,7 +156,7 @@
                <desc>
                   <listOrg>
                      <org role="veranstaltet von">
-                        <orgName key="pmb36247">Burgtheater</orgName>
+                        <orgName key="pmb39689">Theater in der Josefstadt</orgName>
                      </org>
                   </listOrg>
                   <listBibl>
@@ -167,9 +172,9 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
+                        <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
                         <location>
-                           <geo>48,210333 16,361139</geo>
+                           <geo>48,209583 16,351111</geo>
                         </location>
                      </place>
                   </listPlace>

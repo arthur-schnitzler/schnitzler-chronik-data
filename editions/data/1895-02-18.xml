@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -100,36 +100,36 @@
                         <persName ref="pmb11673">Herzl, Theodor</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2420">Friedrich Schik</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb14328">Oskar Blumenthal</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb12331">Adam Müller-Guttenbrunn</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb2161">Emerich von Bukovics</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb28040">Sigmund Geiringer</persName>
+                        <persName ref="pmb10986">Otto Brahm</persName>
                      </person>
                      <person>
                         <persName ref="pmb12037">Karl Langkammer</persName>
                      </person>
                      <person>
-                        <persName ref="pmb10986">Otto Brahm</persName>
+                        <persName ref="pmb12331">Adam Müller-Guttenbrunn</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2739">Hugo Wittmann</persName>
+                        <persName ref="pmb14328">Oskar Blumenthal</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2161">Emerich von Bukovics</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2420">Friedrich Schik</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb28040">Sigmund Geiringer</persName>
                      </person>
                   </listPerson>
                   <listBibl>
                      <bibl>
-                        <title ref="pmb76499">Das neue Ghetto. Schauspiel in vier Acten</title>
+                        <title ref="pmb298657">Pariser Theater. (»Heimat« von Sudermann)</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb298657">Pariser Theater. (»Heimat« von Sudermann)</title>
+                        <title ref="pmb29917">Liebelei. Schauspiel in drei Akten</title>
+                     </bibl>
+                     <bibl>
+                        <title ref="pmb76499">Das neue Ghetto. Schauspiel in vier Acten</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb76501">Tabarin. Schauspiel in einem Act. Frei nach Catulle Mendès</title>
@@ -137,19 +137,19 @@
                      <bibl>
                         <title ref="pmb76502">Wilddiebe. Lustspiel in vier Akten</title>
                      </bibl>
-                     <bibl>
-                        <title ref="pmb29917">Liebelei. Schauspiel in drei Akten</title>
-                     </bibl>
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb182">Paris</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168">Berlin</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb415039">37 Bureau de poste, boulevard Malesherbes, 101</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -157,16 +157,16 @@
                         <orgName ref="pmb29351">Neue Freie Presse</orgName>
                      </org>
                      <org>
-                        <orgName ref="pmb39666">Raimund-Theater</orgName>
-                     </org>
-                     <org>
-                        <orgName ref="pmb36430">Volkstheater</orgName>
+                        <orgName ref="pmb35597">Deutsches Theater Berlin</orgName>
                      </org>
                      <org>
                         <orgName ref="pmb36247">Burgtheater</orgName>
                      </org>
                      <org>
-                        <orgName ref="pmb35597">Deutsches Theater Berlin</orgName>
+                        <orgName ref="pmb36430">Volkstheater</orgName>
+                     </org>
+                     <org>
+                        <orgName ref="pmb39666">Raimund-Theater</orgName>
                      </org>
                   </listOrg>
                </desc>
@@ -183,10 +183,10 @@
                         <persName ref="pmb11673">Herzl, Theodor</persName>
                      </person>
                      <person>
-                        <persName ref="pmb2420">Friedrich Schik</persName>
+                        <persName ref="pmb14328">Oskar Blumenthal</persName>
                      </person>
                      <person>
-                        <persName ref="pmb14328">Oskar Blumenthal</persName>
+                        <persName ref="pmb2420">Friedrich Schik</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -196,7 +196,10 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb415039">37 Bureau de poste, boulevard Malesherbes, 101</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -235,16 +238,13 @@
                         <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb182">Paris</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb45258">München</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb652">Prag</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -309,9 +309,6 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb45258">München</placeName>
                      </place>
                      <place>
@@ -319,6 +316,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb20">Volkstheater</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>

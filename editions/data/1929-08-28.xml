@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -130,13 +130,19 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb147147">Grand Hotel Excelsior Regina</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb772">Marienbad</placeName>
+                        <placeName ref="pmb772">Mariánské Lázně</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb147147">Grand Hotel Excelsior Regina</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb90460">Caux</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb235251">Hasenauerstraße 59</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -149,7 +155,7 @@
             </event>
             <event when-iso="1929-08-28">
                <head>Arthur Schnitzler an Berta Zuckerkandl, [zwischen 28. und
-            29. 8. 1929?]</head>
+                  29. 8. 1929?]</head>
                <desc>
                   <listPerson>
                      <person>
@@ -159,25 +165,25 @@
                         <persName ref="pmb2312">Zuckerkandl, Berta</persName>
                      </person>
                      <person>
-                        <persName ref="pmb299474">Irénée Mauget</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb23787">Maurice Rémon</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb12435">Clara Katharina Pollaczek</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb15015">Suzanne Clauser</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb334641">Pierre-Victor Stock</persName>
                      </person>
                      <person>
                         <persName ref="pmb14442">Édouard Bourdet</persName>
                      </person>
                      <person>
+                        <persName ref="pmb15015">Suzanne Clauser</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb23787">Maurice Rémon</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb299474">Irénée Mauget</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb3138">Paul Géraldy</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb334641">Pierre-Victor Stock</persName>
                      </person>
                      <person>
                         <persName ref="pmb15296">Maurice Delamain</persName>
@@ -186,12 +192,12 @@
                         <persName ref="pmb259336">Jacques Chardonne</persName>
                      </person>
                      <person>
-                        <persName ref="pmb334646">
-                  ?? [Person, die gute Erfahrungen mit Maurice Rémon gemacht hat]
-               </persName>
+                        <persName ref="pmb98775">Gottfried Kunwald</persName>
                      </person>
                      <person>
-                        <persName ref="pmb13833">Wilhelm Bauer</persName>
+                        <persName ref="pmb334646">
+      ?? [Person, die gute Erfahrungen mit Maurice Rémon gemacht hat]
+  </persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -204,9 +210,6 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb90460">Caux</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb166">Frankreich</placeName>
                      </place>
                      <place>
@@ -215,10 +218,25 @@
                      <place>
                         <placeName ref="pmb53208">Hôtel des Alpes-Grand Hôtel</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb168">Berlin</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb510722">Hotel Central</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb147147">Grand Hotel Excelsior Regina</placeName>
+                     </place>
                   </listPlace>
                   <listOrg>
                      <org>
                         <orgName ref="pmb29741">Éditions Stock</orgName>
+                     </org>
+                     <org>
+                        <orgName ref="pmb339813">Max Reinhardts Deutsches Theater und Kammerspiele</orgName>
+                     </org>
+                     <org>
+                        <orgName ref="pmb36907">Paul Zsolnay Verlag</orgName>
                      </org>
                      <org>
                         <orgName ref="pmb29397">Société des Auteurs et Compositeurs Dramatiques</orgName>

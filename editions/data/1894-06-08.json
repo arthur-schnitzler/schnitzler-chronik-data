@@ -41,7 +41,22 @@
  "idno":
  "https://wienerschnitzler.org/tag.html#1894-06-08",
  "head":
- "München"
+ "München",
+ "desc":
+{"listPlace":
+  [
+ {
+ "placeName":
+ "Hotel Maximilian",
+ "ref":
+ ""}
+ ,  {
+ "placeName":
+ "Hauptbahnhof München",
+ "ref":
+ ""}
+ ]
+}
 }, {
  "type":
  "wienerschnitzler",
@@ -52,7 +67,17 @@
  "idno":
  "https://wienerschnitzler.org/tag.html#1894-06-08",
  "head":
- "Salzburg"
+ "Salzburg",
+ "desc":
+{"listPlace":
+  [
+ {
+ "placeName":
+ "Hauptbahnhof Salzburg",
+ "ref":
+ ""}
+ ]
+}
 }, {
  "type":
  "wienerschnitzler",
@@ -70,6 +95,11 @@
  {
  "placeName":
  "Hotel zum goldenen Kreuz [Bad Ischl]",
+ "ref":
+ ""}
+ ,  {
+ "placeName":
+ "Bahnhof Bad Ischl",
  "ref":
  ""}
  ]

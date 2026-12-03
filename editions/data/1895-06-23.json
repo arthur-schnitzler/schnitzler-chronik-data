@@ -106,11 +106,6 @@
   [
  {
  "placeName":
- "Frankgasse 1",
- "ref":
- "pmb168934"}
- ,  {
- "placeName":
  "Bad Ischl",
  "ref":
  "pmb213"}
@@ -144,6 +139,11 @@
  "Schleb",
  "ref":
  "pmb990"}
+ ,  {
+ "placeName":
+ "Frankgasse 1",
+ "ref":
+ "pmb168934"}
  ]
 }
 }, {
@@ -174,6 +174,16 @@
  "pmb2121"},
  {
  "persName":
+ "Paul Heyse",
+ "ref":
+ "pmb11691"},
+ {
+ "persName":
+ "Leon Kellner",
+ "ref":
+ "pmb11904"},
+ {
+ "persName":
  "Heinrich Schnitzler",
  "ref":
  "pmb12692"},
@@ -186,27 +196,7 @@
  "persName":
  "Olga Schnitzler",
  "ref":
- "pmb2173"},
- {
- "persName":
- "Leon Kellner",
- "ref":
- "pmb11904"},
- {
- "persName":
- "Paul Heyse",
- "ref":
- "pmb11691"},
- {
- "persName":
- "Ferdinand Avenarius",
- "ref":
- "pmb10795"},
- {
- "persName":
- "Hermann Rinn",
- "ref":
- "pmb53068"}],
+ "pmb2173"}],
  "listBibl":
   [
  {
@@ -214,6 +204,16 @@
  "Weihe der Kunst",
  "ref":
  "pmb298714"}
+ ,  {
+ "title":
+ "Spiegelbild der Freundschaft",
+ "ref":
+ "pmb30067"}
+ ,  {
+ "title":
+ "Theodor Herzls Lehrjahre (1860–1895). Nach den handschriftlichen Quellen",
+ "ref":
+ "pmb33051"}
  ,  {
  "title":
  "Der Kunstwart. Rundschau über alle Gebiete des Schönen",
@@ -224,34 +224,24 @@
  "Der Judenstaat. Versuch einer modernen Lösung der Judenfrage",
  "ref":
  "pmb33053"}
- ,  {
- "title":
- "Theodor Herzls Lehrjahre (1860–1895). Nach den handschriftlichen Quellen",
- "ref":
- "pmb33051"}
- ,  {
- "title":
- "Spiegelbild der Freundschaft",
- "ref":
- "pmb30067"}
  ],
  "listPlace":
   [
  {
- "placeName":
- "Marburg",
- "ref":
- "pmb59021"}
- ,  {
  "placeName":
  "Paris",
  "ref":
  "pmb182"}
  ,  {
  "placeName":
- "Wien",
+ "Salzkammergut",
  "ref":
- "pmb50"}
+ "pmb429"}
+ ,  {
+ "placeName":
+ "Marburg",
+ "ref":
+ "pmb59021"}
  ,  {
  "placeName":
  "Prag",
@@ -259,22 +249,27 @@
  "pmb652"}
  ,  {
  "placeName":
- "Salzkammergut",
+ "Frankgasse 1",
  "ref":
- "pmb429"}
+ "pmb168934"}
+ ,  {
+ "placeName":
+ "37, Rue Cambon",
+ "ref":
+ "pmb298742"}
  ],
  "listOrg":
   [
  {
  "orgName":
- "Landesmuseum Burgenland",
- "ref":
- "pmb298922"}
- ,  {
- "orgName":
  "Comptoir d’Escompte",
  "ref":
  "pmb298719"}
+ ,  {
+ "orgName":
+ "Landesmuseum Burgenland",
+ "ref":
+ "pmb298922"}
  ]
 }
 }, {
@@ -312,6 +307,11 @@
  "pmb166"}
  ,  {
  "placeName":
+ "Wien",
+ "ref":
+ "pmb50"}
+ ,  {
+ "placeName":
  "Frankgasse 1",
  "ref":
  "pmb168934"}
@@ -320,11 +320,6 @@
  "Salesianergasse 12",
  "ref":
  "pmb192623"}
- ,  {
- "placeName":
- "Wien",
- "ref":
- "pmb50"}
  ]
 }
 }, {

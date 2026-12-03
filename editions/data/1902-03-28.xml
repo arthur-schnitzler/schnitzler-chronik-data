@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -98,13 +98,7 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb173">Rodaun</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb41759">Riviera</placeName>
@@ -115,13 +109,41 @@
                      <place>
                         <placeName ref="pmb40389">Palais Thun-Salm</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb40297">Hofmannsthal-Schlössl</placeName>
+                     </place>
                   </listPlace>
                </desc>
                <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L01210.html</idno>
             </event>
             <event when-iso="1902-03-28">
                <head corresp="#pmb75">Hinterbrühl</head>
-               <desc/>
+               <desc>
+                  <listPlace>
+                     <place corresp="#pmb145165">
+                        <placeName>Hauptstraße 56 [Hinterbrühl]</placeName>
+                     </place>
+                  </listPlace>
+               </desc>
+               <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1902-03-28</idno>
+            </event>
+            <event when-iso="1902-03-28">
+               <head corresp="#pmb50">Wien</head>
+               <desc>
+                  <listPlace>
+                     <place corresp="#59">
+                        <placeName>IX., Alsergrund</placeName>
+                        <listPlace>
+                           <place corresp="#pmb168934">
+                              <placeName>Frankgasse 1</placeName>
+                           </place>
+                        </listPlace>
+                     </place>
+                  </listPlace>
+               </desc>
                <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1902-03-28</idno>
             </event>
          </listEvent>

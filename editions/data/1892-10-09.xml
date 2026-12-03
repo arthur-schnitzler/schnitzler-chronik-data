@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -170,9 +170,6 @@
                         <placeName ref="pmb146">Frankfurt am Main</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb167789">Ordination Arthur Schnitzler [Bösendorferstraße 11]</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb182">Paris</placeName>
                      </place>
                      <place>
@@ -189,6 +186,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb168">Berlin</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -228,6 +228,37 @@
                <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1892-10-09</idno>
             </event>
             <event when-iso="1892-10-09">
+               <head>Private Lesung von Gestern, 9.10.1892</head>
+               <desc>
+                  <listBibl>
+                     <bibl>
+                        <title key="pmb30141">Gestern. Dramatische Studie in einem Akt in Versen</title>
+                        <note type="relation-type">ist Lesung von</note>
+                     </bibl>
+                  </listBibl>
+                  <listPerson>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb2121">Schnitzler, Arthur</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb11740">Hofmannsthal, Hugo von</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place>
+                        <placeName role="veranstaltet in" key="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
+                        <location>
+                           <geo>48,208656 16,375924</geo>
+                        </location>
+                     </place>
+                  </listPlace>
+               </desc>
+               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb336761.html</idno>
+            </event>
+            <event when-iso="1892-10-09">
                <head>Aufführung von Sirenenfahrt, Gringoire, 9.10.1892</head>
                <desc>
                   <listOrg>
@@ -241,7 +272,7 @@
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                      <bibl>
-                        <title key="pmb80247">Gringoire. Oper in einem Akt</title>
+                        <title key="pmb80247">Gringoire. Oper in einem Akt, op. 66</title>
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                   </listBibl>

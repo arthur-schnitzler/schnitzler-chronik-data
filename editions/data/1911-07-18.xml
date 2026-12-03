@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -141,10 +141,16 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb365223">18/1 Post- und Telegraphenamt 110</placeName>
+                        <placeName ref="pmb113">Türkenschanzpark</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
+                        <placeName ref="pmb17">Steiermark</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb189">Semmering</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb291">Gersthof</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb334801">Gasthof Josef Kloßner</placeName>
@@ -153,13 +159,16 @@
                         <placeName ref="pmb334803">Mautern in Steiermark</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb17">Steiermark</placeName>
+                        <placeName ref="pmb365223">18/1 Post- und Telegraphenamt 110</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb113">Türkenschanzpark</placeName>
+                        <placeName ref="pmb415">Bad Aussee</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb90705">Gersthof</placeName>
+                        <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb662">Baden bei Wien</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb68">XVIII., Währing</placeName>
@@ -168,16 +177,7 @@
                         <placeName ref="pmb867">Innsbruck</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb662">Baden bei Wien</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb415">Bad Aussee</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb189">Semmering</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -195,6 +195,14 @@
                            </place>
                            <place corresp="#pmb168815">
                               <placeName>Sternwartestraße 71</placeName>
+                           </place>
+                        </listPlace>
+                     </place>
+                     <place corresp="#69">
+                        <placeName>XIX., Döbling</placeName>
+                        <listPlace>
+                           <place corresp="#pmb169">
+                              <placeName>Pötzleinsdorf</placeName>
                            </place>
                         </listPlace>
                      </place>

@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -103,9 +103,6 @@
                         <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb192623">Salesianergasse 12</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb365229">3/3 Post- und Telegraphenamt 49</placeName>
                      </place>
                      <place>
@@ -113,6 +110,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb483">Reichenau an der Rax</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb192623">Salesianergasse 12</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -193,7 +193,7 @@
                         <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb40583">Dessauer Straße</placeName>
+                        <placeName ref="pmb405854">Dessauer Straße 19</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb45258">München</placeName>
@@ -256,7 +256,7 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer Saal</placeName>
+                        <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
                         <location>
                            <geo>48,209167 16,366111</geo>
                         </location>

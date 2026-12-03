@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -113,8 +113,8 @@
                      </person>
                      <person>
                         <persName ref="pmb4107">
-                  Euripides
-               </persName>
+      Euripides
+  </persName>
                      </person>
                      <person>
                         <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
@@ -148,13 +148,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb305739">Bad Fusch</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb656">Ramgut</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168940">Edmund-Weiß-Gasse 7</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -191,8 +191,13 @@
                      <place corresp="#69">
                         <placeName>XIX., Döbling</placeName>
                         <listPlace>
-                           <place corresp="#pmb231941">
-                              <placeName>Starkfriedgasse 12</placeName>
+                           <place corresp="#pmb169">
+                              <placeName>Pötzleinsdorf</placeName>
+                              <listPlace>
+                                 <place corresp="#pmb231941">
+                                    <placeName>Starkfriedgasse 12</placeName>
+                                 </place>
+                              </listPlace>
                            </place>
                         </listPlace>
                      </place>

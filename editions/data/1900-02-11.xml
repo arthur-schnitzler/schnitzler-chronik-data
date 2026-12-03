@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -113,6 +113,9 @@
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb238114">Havnegade 55</placeName>
+                     </place>
                   </listPlace>
                </desc>
                <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L01012.html</idno>
@@ -128,36 +131,36 @@
                         <persName ref="pmb12740">Schwarzkopf, Gustav</persName>
                      </person>
                      <person>
-                        <persName ref="pmb19106">Friedrich Kapper</persName>
+                        <persName ref="pmb19096">Adele Kapper</persName>
                      </person>
                      <person>
-                        <persName ref="pmb19096">Adele Kapper</persName>
+                        <persName ref="pmb19106">Friedrich Kapper</persName>
                      </person>
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb365266">9/1 Post- und Telegraphenamt 66</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb290824">K.K. Telegrafen Centrale</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb207296">Tiefer Graben 23</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb44">Riedhof</placeName>
+                        <placeName ref="pmb290824">1/1 Telegraphen-Central-Station C.R.</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb34210">Café Kaiserhof (Inh. Johann Wortner) [Wien]</placeName>
                      </place>
                      <place>
+                        <placeName ref="pmb365266">9/1 Post- und Telegraphenamt 66</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb44">Riedhof</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb51">I., Innere Stadt</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -202,9 +205,6 @@
                         <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb36914">Tiergarten</placeName>
                      </place>
                      <place>
@@ -218,6 +218,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb3">Deutsches Theater Berlin</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                </desc>

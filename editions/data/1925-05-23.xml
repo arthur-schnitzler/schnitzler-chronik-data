@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -141,10 +141,10 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
-                        <persName ref="pmb3579">Leopold Jacobson</persName>
+                        <persName ref="pmb11659">Franz Herterich</persName>
                      </person>
                      <person>
-                        <persName ref="pmb11659">Franz Herterich</persName>
+                        <persName ref="pmb3579">Leopold Jacobson</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -152,21 +152,27 @@
                         <title ref="pmb29857">Der Schleier der Beatrice. Schauspiel in fünf Akten</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb36376">Neues Wiener Journal</title>
-                     </bibl>
-                     <bibl>
                         <title ref="pmb307528">Burgtheater. Zum erstenmal: »Der Schleier der Beatrice«, Schauspiel in fünf Akten von Artur Schnitzler</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb33243">Tagebuch</title>
                      </bibl>
+                     <bibl>
+                        <title ref="pmb36376">Neues Wiener Journal</title>
+                     </bibl>
                   </listBibl>
                   <listPlace>
+                     <place>
+                        <placeName ref="pmb166">Frankreich</placeName>
+                     </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb166">Frankreich</placeName>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb235784">Oppolzergasse 6</placeName>
                      </place>
                   </listPlace>
                </desc>

@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -112,9 +112,6 @@
                         <placeName ref="pmb146">Frankfurt am Main</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168934">Frankgasse 1</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb182">Paris</placeName>
                      </place>
                      <place>
@@ -122,6 +119,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb166">Frankreich</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168934">Frankgasse 1</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -164,6 +164,37 @@
                   </listPlace>
                </desc>
                <idno type="wienerschnitzler">https://wienerschnitzler.org/tag.html#1899-02-26</idno>
+            </event>
+            <event when-iso="1899-02-26">
+               <head>Hochzeit von Risa Strisower und Paul Horn, 26.2.1899</head>
+               <desc>
+                  <listPerson>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb18523">Horn, Paul</persName>
+                     </person>
+                     <person role="hat mitwirkend">
+                        <persName key="pmb18530">Horn, Risa</persName>
+                     </person>
+                     <person role="hat teilnehmend">
+                        <persName key="pmb2121">Schnitzler, Arthur</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place>
+                        <placeName role="veranstaltet in" key="pmb233016">Stadttempel</placeName>
+                        <location>
+                           <geo>48,211649 16,374825</geo>
+                        </location>
+                     </place>
+                     <place>
+                        <placeName role="veranstaltet in" key="pmb199530">Kolingasse 13</placeName>
+                        <location>
+                           <geo>48,216542 16,363548</geo>
+                        </location>
+                     </place>
+                  </listPlace>
+               </desc>
+               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb353320.html</idno>
             </event>
             <event when-iso="1899-02-26">
                <head>Siebtes Abonnementkonzert der Wiener Philharmoniker, 26.2.1899</head>

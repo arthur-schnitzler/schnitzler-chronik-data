@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -111,9 +111,6 @@
                         <placeName ref="pmb36300">Kopenhagen</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb365086">?? [Nördlich der Lofoten im Atlantik]</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb40700">Göteborg</placeName>
                      </place>
                      <place>
@@ -121,6 +118,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb43570">Dänemark</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb365086">?? [Nördlich der Lofoten im Atlantik]</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -144,16 +144,13 @@
                      <person>
                         <persName ref="pmb12064">Georg Christoph Lichtenberg</persName>
                      </person>
-                     <person>
-                        <persName ref="pmb154784">Eugen Reichel</persName>
-                     </person>
                   </listPerson>
                   <listBibl>
                      <bibl>
-                        <title ref="pmb333764">Georg Christ. Lichtenbergs ausgewählte Schriften</title>
+                        <title ref="pmb299563">Recepte. Ein Kochbuch für Schriftsteller und Künstler</title>
                      </bibl>
                      <bibl>
-                        <title ref="pmb299563">Recepte. Ein Kochbuch für Schriftsteller und Künstler</title>
+                        <title ref="pmb333764">Georg Christ. Lichtenbergs ausgewählte Schriften</title>
                      </bibl>
                      <bibl>
                         <title ref="pmb333768">Ein neues Gesetz. Novelle</title>
@@ -161,19 +158,19 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb42542">Tromsø</placeName>
+                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb36300">Kopenhagen</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb365214">1/1 Post- und Telegraphenamt 1</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb91161">Lofoten</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb207296">Tiefer Graben 23</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb41240">Österreich</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb42542">Tromsø</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
@@ -182,15 +179,15 @@
                         <placeName ref="pmb958">Skodsborg</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb36300">Kopenhagen</placeName>
+                        <placeName ref="pmb365086">?? [Nördlich der Lofoten im Atlantik]</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
                      <org>
-                        <orgName ref="pmb333759">Sig Jarl</orgName>
+                        <orgName ref="pmb29666">Philipp Reclam jun.</orgName>
                      </org>
                      <org>
-                        <orgName ref="pmb29666">Philipp Reclam jun.</orgName>
+                        <orgName ref="pmb333759">Sig Jarl</orgName>
                      </org>
                   </listOrg>
                </desc>
@@ -223,16 +220,16 @@
                         <placeName ref="pmb36300">Kopenhagen</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb40290">Trondheim</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb42671">rue Feydeau</placeName>
+                        <placeName ref="pmb42671">24, rue Feydeau</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb958">Skodsborg</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb1091">Badehotellet</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb40290">Trondheim</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb40903">Hotel Kongen af Danmark</placeName>

@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -126,10 +126,13 @@
                   </listPerson>
                   <listPlace>
                      <place>
+                        <placeName ref="pmb189">Semmering</placeName>
+                     </place>
+                     <place>
                         <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb189">Semmering</placeName>
+                        <placeName ref="pmb204">Hotel Panhans</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -151,10 +154,10 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
+                        <placeName ref="pmb50">Wien</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -175,8 +178,8 @@
                      </person>
                      <person>
                         <persName ref="pmb5539">
-                  Jesus
-               </persName>
+      Jesus
+  </persName>
                      </person>
                      <person>
                         <persName ref="pmb2173">Olga Schnitzler</persName>
@@ -198,9 +201,6 @@
                         <placeName ref="pmb168">Berlin</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb249577">Kochgasse 8</placeName>
                      </place>
                      <place>
@@ -208,6 +208,9 @@
                      </place>
                      <place>
                         <placeName ref="pmb208">Kleines Theater</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -224,7 +227,7 @@
                         <placeName>Hotel und Restaurant »Prinz Wilhelm«</placeName>
                      </place>
                      <place corresp="#pmb233777">
-                        <placeName>Bülowstraße 90</placeName>
+                        <placeName>Bülowstraße 90/91</placeName>
                      </place>
                      <place corresp="#pmb362">
                         <placeName>Potsdamer Straße</placeName>

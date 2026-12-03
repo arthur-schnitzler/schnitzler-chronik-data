@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -114,13 +114,13 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb1276">Peter-Hille-Straße</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb167782">Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb213">Bad Ischl</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb1276">Peter-Hille-Straße 72</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
@@ -173,16 +173,16 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb213">Bad Ischl</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb305739">Bad Fusch</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb597">Kohlmarkt</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb842">Karlsbad</placeName>
+                        <placeName ref="pmb842">Karlovy Vary</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb213">Bad Ischl</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -204,24 +204,19 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
+                        <persName ref="pmb10863">Richard Beer-Hofmann</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb11740">Hugo von Hofmannsthal</persName>
                      </person>
                      <person>
                         <persName ref="pmb24651">Rudolf Schwarzkopf</persName>
                      </person>
                      <person>
-                        <persName ref="pmb26537">Felix Viktor Wachtel</persName>
-                     </person>
-                     <person>
                         <persName ref="pmb24686">Christine Kepert</persName>
                      </person>
                      <person>
-                        <persName ref="pmb10863">Richard Beer-Hofmann</persName>
-                     </person>
-                     <person>
-                        <persName ref="pmb335138">
-                  ?? [Köchin von Gustav Schwarzkopf, 1893]
-               </persName>
+                        <persName ref="pmb26537">Felix Viktor Wachtel</persName>
                      </person>
                      <person>
                         <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
@@ -230,10 +225,15 @@
                         <persName ref="pmb18404">Anna von Hofmannsthal</persName>
                      </person>
                      <person>
+                        <persName ref="pmb24645">Emil Schwarzkopf</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb24648">Max Schwarzkopf</persName>
                      </person>
                      <person>
-                        <persName ref="pmb24645">Emil Schwarzkopf</persName>
+                        <persName ref="pmb335138">
+      ?? [Köchin von Gustav Schwarzkopf, 1893]
+  </persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -242,9 +242,6 @@
                      </bibl>
                   </listBibl>
                   <listPlace>
-                     <place>
-                        <placeName ref="pmb968">Mödling</placeName>
-                     </place>
                      <place>
                         <placeName ref="pmb213">Bad Ischl</placeName>
                      </place>
@@ -256,6 +253,12 @@
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb44413">Brühl</placeName>
                      </place>
                   </listPlace>
                </desc>

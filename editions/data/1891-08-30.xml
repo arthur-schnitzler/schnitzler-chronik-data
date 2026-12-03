@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -125,13 +125,7 @@
                   </listBibl>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb167789">Ordination Arthur Schnitzler [Bösendorferstraße 11]</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb34305">Liechtensteinstraße [Hinterbrühl]</placeName>
-                     </place>
-                     <place>
-                        <placeName ref="pmb42968">Stadttheater [Brünn]</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
@@ -140,10 +134,13 @@
                         <placeName ref="pmb788">Hybešova</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb789">Buchfeldgasse</placeName>
+                        <placeName ref="pmb789">Buchfeldgasse 8</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb833">Brünn</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
                      </place>
                   </listPlace>
                   <listOrg>
@@ -152,6 +149,9 @@
                      </org>
                      <org>
                         <orgName ref="pmb42965">Holzwarth &amp;  Ortony</orgName>
+                     </org>
+                     <org>
+                        <orgName ref="pmb510043">Deutsches Stadttheater Brünn</orgName>
                      </org>
                   </listOrg>
                </desc>

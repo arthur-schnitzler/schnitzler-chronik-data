@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -140,6 +140,9 @@
                      <place>
                         <placeName ref="pmb462">Venedig</placeName>
                      </place>
+                     <place>
+                        <placeName ref="pmb310">Grand Hotel Bauer-Grünwald</placeName>
+                     </place>
                   </listPlace>
                </desc>
                <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L02066.html</idno>
@@ -160,7 +163,7 @@
                         <placeName ref="pmb168815">Sternwartestraße 71</placeName>
                      </place>
                      <place>
-                        <placeName ref="pmb50">Wien</placeName>
+                        <placeName ref="pmb207274">Haus Bahr</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -177,10 +180,28 @@
                         <persName ref="pmb2121">Schnitzler, Arthur</persName>
                      </person>
                      <person>
+                        <persName ref="pmb10860">Paula Beer-Hofmann</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb10863">Richard Beer-Hofmann</persName>
+                     </person>
+                     <person>
                         <persName ref="pmb12692">Heinrich Schnitzler</persName>
                      </person>
                      <person>
-                        <persName ref="pmb364376">Joseph Bonnet</persName>
+                        <persName ref="pmb12886">Eduard Stucken</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb16477">Albert Frankfurter</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb16479">Ella Frankfurter</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb2496">Arthur Kaufmann</persName>
+                     </person>
+                     <person>
+                        <persName ref="pmb25696">Ania Stucken</persName>
                      </person>
                   </listPerson>
                   <listBibl>
@@ -191,6 +212,12 @@
                   <listPlace>
                      <place>
                         <placeName ref="pmb462">Venedig</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb184980">Ristorante Pilsen</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb34050">Hotel de l’Europe [Venedig]</placeName>
                      </place>
                   </listPlace>
                </desc>

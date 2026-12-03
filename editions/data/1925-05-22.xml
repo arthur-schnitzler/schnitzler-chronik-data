@@ -24,7 +24,7 @@
          <publicationStmt>
             <publisher>Austrian Centre for Digital Humanities</publisher>
             <pubPlace>Vienna</pubPlace>
-            <date when-iso="2026-10-19.">19.10.2026</date>
+            <date when-iso="2026-12-03.">03.12.2026</date>
             <availability>
                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">
                   <p>Sie dürfen: Teilen — das Material in jedwedem Format oder
@@ -116,13 +116,16 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
-                     </place>
-                     <place>
                         <placeName ref="pmb30">Salzburg</placeName>
                      </place>
                      <place>
                         <placeName ref="pmb50">Wien</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb168815">Sternwartestraße 71</placeName>
+                     </place>
+                     <place>
+                        <placeName ref="pmb230">Österreichischer Hof</placeName>
                      </place>
                   </listPlace>
                </desc>
@@ -139,7 +142,7 @@
                               <placeName>Burgtheater</placeName>
                            </place>
                            <place corresp="#pmb48198">
-                              <placeName>Redoutensaal</placeName>
+                              <placeName>Redoutensäle</placeName>
                            </place>
                         </listPlace>
                      </place>
@@ -168,7 +171,7 @@
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                      <bibl>
-                        <title key="pmb253753">Bal costumé</title>
+                        <title key="pmb253753">Bal costumé, op. 103</title>
                         <note type="relation-type">ist Aufführung von</note>
                      </bibl>
                      <bibl>
@@ -183,7 +186,7 @@
                   </listPerson>
                   <listPlace>
                      <place>
-                        <placeName role="veranstaltet in" key="pmb48198">Redoutensaal</placeName>
+                        <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
                         <location>
                            <geo>48,206783 16,366551</geo>
                         </location>

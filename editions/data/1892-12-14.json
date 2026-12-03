@@ -88,11 +88,6 @@
   [
  {
  "placeName":
- "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
- "ref":
- "pmb167782"}
- ,  {
- "placeName":
  "Wollzeile 15 (»Berthahof«)",
  "ref":
  "pmb190427"}
@@ -116,6 +111,11 @@
  "Wien",
  "ref":
  "pmb50"}
+ ,  {
+ "placeName":
+ "Wohnung und Ordination Arthur Schnitzler Grillparzerstraße 7/3. Stock",
+ "ref":
+ "pmb167782"}
  ,  {
  "placeName":
  "IX., Alsergrund",
@@ -145,6 +145,50 @@
  ,  {
  "placeName":
  "Gürtel",
+ "ref":
+ ""}
+ ]
+}
+}, {
+ "type":
+ "URL",
+ "subtype":
+ "schnitzler-kultur",
+ "filename":
+ "pmb405512",
+ "idno":
+ "https://schnitzler-kultur.acdh.oeaw.ac.at/pmb405512.html",
+ "head":
+ "Aufführung von Die Jüdin von Toledo, 14.12.1892",
+ "desc":
+{"listOrg":
+  [
+ {
+ "orgName":
+ "Burgtheater",
+ "ref":
+ ""}
+ ],
+ "listBibl":
+  [
+ {
+ "title":
+ "Die Jüdin von Toledo",
+ "ref":
+ ""}
+ ],
+ "listPerson":
+  [
+{
+ "persName":
+ "Arthur Schnitzler",
+ "ref":
+ ""}],
+ "listPlace":
+  [
+ {
+ "placeName":
+ "Burgtheater",
  "ref":
  ""}
  ]

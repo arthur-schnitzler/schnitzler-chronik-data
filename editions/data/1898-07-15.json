@@ -73,29 +73,29 @@
   [
  {
  "placeName":
- "Post- und Telegraphenamt Graz Murvorstadt",
- "ref":
- "pmb365616"}
- ,  {
- "placeName":
- "1/1 Post- und Telegraphenamt 1",
- "ref":
- "pmb365214"}
- ,  {
- "placeName":
- "Graz",
- "ref":
- "pmb860"}
- ,  {
- "placeName":
  "Tiefer Graben 23",
  "ref":
  "pmb207296"}
  ,  {
  "placeName":
- "I., Innere Stadt",
+ "Salzburg",
  "ref":
- "pmb51"}
+ "pmb30"}
+ ,  {
+ "placeName":
+ "Bad Fusch",
+ "ref":
+ "pmb305739"}
+ ,  {
+ "placeName":
+ "Villa Dr. Wassing",
+ "ref":
+ "pmb34014"}
+ ,  {
+ "placeName":
+ "Bruck an der Großglocknerstraße",
+ "ref":
+ "pmb34191"}
  ,  {
  "placeName":
  "Steinach",
@@ -108,9 +108,14 @@
  "pmb35496"}
  ,  {
  "placeName":
- "Bischofshofen",
+ "1/1 Post- und Telegraphenamt 1",
  "ref":
- "pmb41003"}
+ "pmb365214"}
+ ,  {
+ "placeName":
+ "Post- und Telegraphenamt Graz Murvorstadt",
+ "ref":
+ "pmb365616"}
  ,  {
  "placeName":
  "Zell am See",
@@ -118,19 +123,19 @@
  "pmb40336"}
  ,  {
  "placeName":
- "Bruck an der Großglocknerstraße",
- "ref":
- "pmb34191"}
- ,  {
- "placeName":
- "Bad Fusch",
- "ref":
- "pmb305739"}
- ,  {
- "placeName":
  "Ferleiten",
  "ref":
  "pmb40632"}
+ ,  {
+ "placeName":
+ "Bischofshofen",
+ "ref":
+ "pmb41003"}
+ ,  {
+ "placeName":
+ "I., Innere Stadt",
+ "ref":
+ "pmb51"}
  ,  {
  "placeName":
  "Bad Gastein",
@@ -138,14 +143,9 @@
  "pmb521"}
  ,  {
  "placeName":
- "Salzburg",
+ "Graz",
  "ref":
- "pmb30"}
- ,  {
- "placeName":
- "Villa Dr. Wassing",
- "ref":
- "pmb34014"}
+ "pmb860"}
  ]
 }
 }, {
@@ -178,24 +178,9 @@
   [
  {
  "placeName":
- "Post- und Telegraphenamt Graz Murvorstadt",
- "ref":
- "pmb365616"}
- ,  {
- "placeName":
- "Graz",
- "ref":
- "pmb860"}
- ,  {
- "placeName":
  "Tiefer Graben 23",
  "ref":
  "pmb207296"}
- ,  {
- "placeName":
- "Wien",
- "ref":
- "pmb50"}
  ,  {
  "placeName":
  "Salzburg",
@@ -206,6 +191,21 @@
  "Villa Dr. Wassing",
  "ref":
  "pmb34014"}
+ ,  {
+ "placeName":
+ "Post- und Telegraphenamt Graz Murvorstadt",
+ "ref":
+ "pmb365616"}
+ ,  {
+ "placeName":
+ "Wien",
+ "ref":
+ "pmb50"}
+ ,  {
+ "placeName":
+ "Graz",
+ "ref":
+ "pmb860"}
  ]
 }
 }, {
@@ -273,11 +273,6 @@
  "pmb34014"}
  ,  {
  "placeName":
- "Hotel Elefant [Graz]",
- "ref":
- "pmb34018"}
- ,  {
- "placeName":
  "Steindorf am Ossiacher See",
  "ref":
  "pmb34860"}
@@ -301,6 +296,11 @@
  "Graz",
  "ref":
  "pmb860"}
+ ,  {
+ "placeName":
+ "Hotel Elefant [Graz]",
+ "ref":
+ "pmb34018"}
  ]
 }
 }, {
@@ -386,16 +386,6 @@
  "pmb34014"}
  ,  {
  "placeName":
- "Hotel Elefant [Graz]",
- "ref":
- "pmb34018"}
- ,  {
- "placeName":
- "Tschortkiw",
- "ref":
- "pmb45274"}
- ,  {
- "placeName":
  "Wien",
  "ref":
  "pmb50"}
@@ -409,6 +399,16 @@
  "Graz",
  "ref":
  "pmb860"}
+ ,  {
+ "placeName":
+ "Hotel Elefant [Graz]",
+ "ref":
+ "pmb34018"}
+ ,  {
+ "placeName":
+ "Tschortkiw",
+ "ref":
+ "pmb45274"}
  ]
 }
 }, {
