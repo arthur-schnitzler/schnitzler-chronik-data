@@ -3971,24 +3971,27 @@
                         <person>
                            <persName ref="pmb12698">Julius Schnitzler</persName>
                         </person>
+                        <person>
+                           <persName ref="pmb11740">Hugo von Hofmannsthal</persName>
+                        </person>
                      </listPerson>
                      <listBibl>
                         <bibl>
-                           <title ref="pmb29823">Das Märchen. Schauspiel in drei Aufzügen</title>
+                           <title ref="pmb31965">Die drei Elixire</title>
                         </bibl>
                         <bibl>
                            <title ref="pmb29935">Anatol</title>
                         </bibl>
                         <bibl>
-                           <title ref="pmb31965">Die drei Elixire</title>
+                           <title ref="pmb29823">Das Märchen. Schauspiel in drei Aufzügen</title>
                         </bibl>
                      </listBibl>
                      <listPlace>
                         <place>
-                           <placeName ref="pmb34305">Liechtensteinstraße [Hinterbrühl]</placeName>
+                           <placeName ref="pmb50">Wien</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb50">Wien</placeName>
+                           <placeName ref="pmb833">Brünn</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb788">Hybešova</placeName>
@@ -3997,7 +4000,7 @@
                            <placeName ref="pmb789">Buchfeldgasse 8</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb833">Brünn</placeName>
+                           <placeName ref="pmb630687">Liechtensteinstraße 3</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb167789">Wohnung und Ordination Arthur Schnitzler, Bösendorferstraße 11</placeName>
@@ -56397,12 +56400,17 @@
                            <placeName ref="pmb168">Berlin</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb34034">Uppsala</placeName>
-                        </place>
-                        <place>
                            <placeName ref="pmb365226">18/1 Post- und Telegraphenamt 111</placeName>
                         </place>
+                        <place>
+                           <placeName ref="pmb34034">Uppsala</placeName>
+                        </place>
                      </listPlace>
+                     <listEvent>
+                        <event>
+                           <eventName ref="pmb35152">Uraufführung von Freiwild, 3.11.1896</eventName>
+                        </event>
+                     </listEvent>
                   </desc>
                   <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L00613.html</idno>
                </event>
@@ -56526,9 +56534,6 @@
                            <persName ref="pmb11740">Hofmannsthal, Hugo von</persName>
                         </person>
                         <person>
-                           <persName ref="pmb10863">Richard Beer-Hofmann</persName>
-                        </person>
-                        <person>
                            <persName ref="pmb10986">Otto Brahm</persName>
                         </person>
                         <person>
@@ -56537,13 +56542,16 @@
                         <person>
                            <persName ref="pmb11701">Georg Hirschfeld</persName>
                         </person>
+                        <person>
+                           <persName ref="pmb10863">Richard Beer-Hofmann</persName>
+                        </person>
                      </listPerson>
                      <listBibl>
                         <bibl>
-                           <title ref="pmb29899">Freiwild. Schauspiel in 3 Akten</title>
+                           <title ref="pmb30279">Der Thor und der Tod</title>
                         </bibl>
                         <bibl>
-                           <title ref="pmb30279">Der Thor und der Tod</title>
+                           <title ref="pmb29899">Freiwild. Schauspiel in 3 Akten</title>
                         </bibl>
                         <bibl>
                            <title ref="pmb34220">Geschichte der beiden Liebespaare</title>
@@ -56560,6 +56568,11 @@
                            <placeName ref="pmb50">Wien</placeName>
                         </place>
                      </listPlace>
+                     <listEvent>
+                        <event>
+                           <eventName ref="pmb42740">1. Generalprobe von Freiwild, 31.10.1896</eventName>
+                        </event>
+                     </listEvent>
                   </desc>
                   <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L00614.html</idno>
                </event>
@@ -61927,22 +61940,25 @@
                            <persName ref="pmb11740">Hofmannsthal, Hugo von</persName>
                         </person>
                         <person>
-                           <persName ref="pmb11168">Maurice Donnay</persName>
+                           <persName ref="pmb11485">Paul Goldmann</persName>
                         </person>
                         <person>
-                           <persName ref="pmb11485">Paul Goldmann</persName>
+                           <persName ref="pmb18201">Paul Ernest Hervieu</persName>
+                        </person>
+                        <person>
+                           <persName ref="pmb11168">Maurice Donnay</persName>
                         </person>
                         <person>
                            <persName ref="pmb11657">Abel Hermant</persName>
                         </person>
                         <person>
-                           <persName ref="pmb12468">Ferdinand Raimund</persName>
-                        </person>
-                        <person>
                            <persName ref="pmb17522">Gustave Guiches</persName>
                         </person>
                         <person>
-                           <persName ref="pmb18201">Paul Ernest Hervieu</persName>
+                           <persName ref="pmb12468">Ferdinand Raimund</persName>
+                        </person>
+                        <person>
+                           <persName ref="pmb2378">Marie Reinhard</persName>
                         </person>
                         <person>
                            <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
@@ -61950,22 +61966,19 @@
                         <person>
                            <persName ref="pmb18404">Anna von Hofmannsthal</persName>
                         </person>
-                        <person>
-                           <persName ref="pmb2378">Marie Reinhard</persName>
-                        </person>
                      </listPerson>
                      <listBibl>
                         <bibl>
-                           <title ref="pmb32169">La Douloureuse</title>
+                           <title ref="pmb39519">Männerrecht</title>
                         </bibl>
                         <bibl>
-                           <title ref="pmb32171">Snob</title>
+                           <title ref="pmb32169">La Douloureuse</title>
                         </bibl>
                         <bibl>
                            <title ref="pmb32173">La Carrière</title>
                         </bibl>
                         <bibl>
-                           <title ref="pmb39519">Männerrecht</title>
+                           <title ref="pmb32171">Snob</title>
                         </bibl>
                         <bibl>
                            <title ref="pmb32444">Der Alpenkönig und der Menschenfeind</title>
@@ -61973,15 +61986,32 @@
                      </listBibl>
                      <listPlace>
                         <place>
+                           <placeName ref="pmb592">5, rue de Maubeuge</placeName>
+                        </place>
+                        <place>
                            <placeName ref="pmb182">Paris</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb50">Wien</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb592">5, rue de Maubeuge</placeName>
+                           <placeName ref="pmb192623">Salesianergasse 12</placeName>
                         </place>
                      </listPlace>
+                     <listEvent>
+                        <event>
+                           <eventName ref="pmb208926">Aufführung von La loi de l’homme, Mieux vaut douceur et Violence, 21.4.1897</eventName>
+                        </event>
+                        <event>
+                           <eventName ref="pmb208927">Aufführung von Elle et lui, La Douloureuse, 22.4.1897</eventName>
+                        </event>
+                        <event>
+                           <eventName ref="pmb208922">Aufführung von La Carrière, 17.4.1897</eventName>
+                        </event>
+                        <event>
+                           <eventName ref="pmb208928">Aufführung von Snob, 23.4.1897</eventName>
+                        </event>
+                     </listEvent>
                   </desc>
                   <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L00671.html</idno>
                </event>
@@ -64530,19 +64560,19 @@
                      </listPerson>
                      <listPlace>
                         <place>
-                           <placeName ref="pmb30">Salzburg</placeName>
-                        </place>
-                        <place>
                            <placeName ref="pmb305739">Bad Fusch</placeName>
-                        </place>
-                        <place>
-                           <placeName ref="pmb34305">Liechtensteinstraße [Hinterbrühl]</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb50">Wien</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb213">Bad Ischl</placeName>
+                           <placeName ref="pmb630682">Liechtensteinstraße 10 [Vorderbrühl]</placeName>
+                        </place>
+                        <place>
+                           <placeName ref="pmb30">Salzburg</placeName>
+                        </place>
+                        <place>
+                           <placeName ref="pmb414">Hotel und Pension Rudolfshöhe (Leopold Petter)</placeName>
                         </place>
                      </listPlace>
                   </desc>
@@ -65551,8 +65581,8 @@
                         </person>
                         <person>
                            <persName ref="pmb34161">
-      Herschmann
-  </persName>
+            Herschmann
+          </persName>
                         </person>
                         <person>
                            <persName ref="pmb23209">Carl Reinhard</persName>
@@ -67295,6 +67325,9 @@
                            <persName ref="pmb10863">Richard Beer-Hofmann</persName>
                         </person>
                         <person>
+                           <persName ref="pmb3787">Ermete Zacconi</persName>
+                        </person>
+                        <person>
                            <persName ref="pmb11737">Hugo August von Hofmannsthal</persName>
                         </person>
                         <person>
@@ -67304,33 +67337,41 @@
                            <persName ref="pmb2378">Marie Reinhard</persName>
                         </person>
                         <person>
-                           <persName ref="pmb3787">Ermete Zacconi</persName>
+                           <persName ref="pmb42794">
+                  ?? [Totgeborener Sohn von Arthur Schnitzler und Marie Reinhard]
+               </persName>
                         </person>
                         <person>
-                           <persName ref="pmb42794">
-      ?? [Totgeborener Sohn von Arthur Schnitzler und Marie Reinhard]
-  </persName>
+                           <persName ref="pmb2412">William Shakespeare</persName>
                         </person>
                      </listPerson>
                      <listBibl>
                         <bibl>
-                           <title ref="pmb31623">König Lear. Trauerspiel in fünf Aufzügen</title>
+                           <title ref="pmb200366">Re Lear</title>
                         </bibl>
                      </listBibl>
                      <listPlace>
                         <place>
-                           <placeName ref="pmb50">Wien</placeName>
+                           <placeName ref="pmb75">Hinterbrühl</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb75">Hinterbrühl</placeName>
+                           <placeName ref="pmb50">Wien</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb118">Carl-Theater</placeName>
                         </place>
                         <place>
+                           <placeName ref="pmb630774">Gießhüblerstraße 2</placeName>
+                        </place>
+                        <place>
                            <placeName ref="pmb168934">Frankgasse 1</placeName>
                         </place>
                      </listPlace>
+                     <listEvent>
+                        <event>
+                           <eventName ref="pmb45832">Aufführung von Re Lear, 30.9.1897</eventName>
+                        </event>
+                     </listEvent>
                   </desc>
                   <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L00728.html</idno>
                </event>
@@ -70063,24 +70104,24 @@
                            <persName ref="pmb2121">Schnitzler, Arthur</persName>
                         </person>
                         <person>
+                           <persName ref="pmb20066">Camilla Landi</persName>
+                        </person>
+                        <person>
                            <persName ref="pmb10863">Richard Beer-Hofmann</persName>
                         </person>
                         <person>
                            <persName ref="pmb10992">Georg Brandes</persName>
                         </person>
-                        <person>
-                           <persName ref="pmb20066">Camilla Landi</persName>
-                        </person>
                      </listPerson>
                      <listBibl>
+                        <bibl>
+                           <title ref="pmb33243">Tagebuch</title>
+                        </bibl>
                         <bibl>
                            <title ref="pmb29899">Freiwild. Schauspiel in 3 Akten</title>
                         </bibl>
                      </listBibl>
                      <listPlace>
-                        <place>
-                           <placeName ref="pmb118">Carl-Theater</placeName>
-                        </place>
                         <place>
                            <placeName ref="pmb4">Bösendorfer-Saal</placeName>
                         </place>
@@ -70088,9 +70129,20 @@
                            <placeName ref="pmb50">Wien</placeName>
                         </place>
                         <place>
+                           <placeName ref="pmb192623">Salesianergasse 12</placeName>
+                        </place>
+                        <place>
                            <placeName ref="pmb168934">Frankgasse 1</placeName>
                         </place>
                      </listPlace>
+                     <listEvent>
+                        <event>
+                           <eventName ref="pmb630691">I. Liederabend von Camilla Landi, 11.2.1898</eventName>
+                        </event>
+                        <event>
+                           <eventName ref="pmb35161">Premiere von Freiwild, 4.2.1898</eventName>
+                        </event>
+                     </listEvent>
                   </desc>
                   <idno type="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/L00771.html</idno>
                </event>
@@ -70974,19 +71026,19 @@
                      </listBibl>
                      <listPlace>
                         <place>
-                           <placeName ref="pmb498">Am Hof</placeName>
+                           <placeName ref="pmb819">Café Pucher</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb819">Café Pucher</placeName>
+                           <placeName ref="pmb630728">Am Hof 13</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb14">Burgtheater</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb168934">Frankgasse 1</placeName>
+                           <placeName ref="pmb192623">Salesianergasse 12</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb50">Wien</placeName>
+                           <placeName ref="pmb168934">Frankgasse 1</placeName>
                         </place>
                      </listPlace>
                      <listEvent>
@@ -74148,10 +74200,13 @@
                      </listBibl>
                      <listPlace>
                         <place>
-                           <placeName ref="pmb34104">Gießhüblerstraße</placeName>
+                           <placeName ref="pmb45274">Tschortkiw</placeName>
                         </place>
                         <place>
-                           <placeName ref="pmb45274">Tschortkiw</placeName>
+                           <placeName ref="pmb630774">Gießhüblerstraße 2</placeName>
+                        </place>
+                        <place>
+                           <placeName ref="pmb630771">k.u.k. Cavallerie-Kaserne</placeName>
                         </place>
                         <place>
                            <placeName ref="pmb34014">Villa Dr. Wassing</placeName>
